@@ -98,6 +98,7 @@ amazon-lab126-smart-a60e27-bulb-dimmable,Amazon,"Amazon Smart A60/E27 Bulb, Dimm
 dcl-9bafcb9af4d2688a,Amazon,Amazon Smart Bulb Pro A19 (7RNXA2),Lighting,reference-record,certified-model-software,CSA264ONMAT55479-24,2026-09-04,Wi-Fi,,0,https://mattercatalog.com/product/dcl-9bafcb9af4d2688a
 dcl-b4c60d6b0aa06113,Amazon,Amazon Smart Bulb Pro BR30,Lighting,reference-record,certified,CSA264OOMAT55480-24,2026-09-04,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b4c60d6b0aa06113
 dcl-c60853466f5a6a9e,Amazon,Amazon Smart LED Floor Lamp,Lighting,reference-record,certified,CSA2646FMAT54823-24,2026-08-07,Wi-Fi,,0,https://mattercatalog.com/product/dcl-c60853466f5a6a9e
+dcl-6c7a3757a7f2544d,Amazon,Amazon Smart Plug (CH25PT),Plugs,reference-record,certified-model-software,CSA265WMMAT57062-24,2026-11-30,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6c7a3757a7f2544d
 dcl-cc229b983f224b22,Amazon,Amazon Smart Recessed Downlight Pro,Lighting,reference-record,certified,CSA264OPMAT55481-24,2026-09-04,Wi-Fi,,0,https://mattercatalog.com/product/dcl-cc229b983f224b22
 dcl-ef372574727ed194,Amazon Basics,Amazon Basics Smart Ceiling LED light,Lighting,reference-record,certified,CSA2646HMAT54825-24,2026-08-07,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-ef372574727ed194
 dcl-cf2434dabff59177,Amazon Basics,Amazon Basics Smart Indoor Plug - Single outlet,Plugs,us-product,none,,,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-cf2434dabff59177
@@ -471,6 +472,7 @@ dcl-185840e59872921f,Bosch,Bosch Radiator Thermostat II [+M] PRO,Thermostats,ref
 dcl-3a54250d3986e782,Bosch,Bosch SH Bridge,Hubs,outside-us,certified,CSA24035SWC60152-M2,2024-06-19,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-3a54250d3986e782
 b225ceba6dffbff0,Bosch,Bosch Smart Kitchen Dock,Hubs,unverified-listing,claimed-unverified,,,,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/b225ceba6dffbff0
 dcl-d9904fc0be7752da,Bosch,Bosch Spotless Cleaning Robot,Robot Vacuums,outside-us,certified,CSA261BOMAT51124-24,2026-03-03,Wi-Fi,,0,https://mattercatalog.com/product/dcl-d9904fc0be7752da
+dcl-61a353c899d354a3,Bouygues Telecom,Bouygues BboxTV-4B (UIW4084BYT),TVs,reference-record,certified-model-software,CSA25G7VMAT49261-24,2025-12-23,Thread,,0,https://mattercatalog.com/product/dcl-61a353c899d354a3
 bboxtv4a,Bouygues Telecom,Bouygues BboxTV4A,Other,outside-us,certified,CSA25651MAT46499-24,2025-08-25,Thread,,0,https://mattercatalog.com/product/bboxtv4a
 dcl-1f827a34a6931bb3,Brel,Brel BEMQ35,Blinds,reference-record,certified,CSA243E4MAT43671-24,2024-08-05,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-1f827a34a6931bb3
 dcl-0297579191c16688,Brel,Brel BJEM24D-0.8,Blinds,reference-record,certified,CSA243CAMAT43645-24,2024-07-29,Thread,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-0297579191c16688
@@ -931,7 +933,14 @@ dcl-c26a8f5fd12c8f95,Ecosense,Ecosense EcoQube Apex (EA200),Sensors,reference-re
 1104c9871fd56689,Ecovacs,ECOVACS DEEBOT X2 OMNI Floor Cleaning Robot,Robot Vacuums,reference-record,certified,CSA24380MAT43571-24,2024-06-28,,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/1104c9871fd56689
 8e780a7cb462a40b,Ecovacs,ECOVACS DEEBOT X8 ProPlus AI Floor Cleaning Robot,Robot Vacuums,reference-record,claimed-unverified,,,,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/8e780a7cb462a40b
 ecovacs-home-service-robotics-co-ltd-floor-cleaning-robot,Ecovacs,Ecovacs Floor Cleaning Robot,Robot Vacuums,us-product,certified,CSA25FA6MAT48888-24,,Wi-Fi,,1,https://mattercatalog.com/product/ecovacs-home-service-robotics-co-ltd-floor-cleaning-robot
+dcl-2ad31a27a3b4169a,Ecovacs,Ecovacs Matter device (certificate CSA264ZUMAT55882),Other,reference-record,certified,CSA264ZUMAT55882-24,2026-10-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-2ad31a27a3b4169a
+dcl-799b20295905da44,Ecovacs,Ecovacs Matter device (certificate CSA26501MAT55889),Other,reference-record,certified,CSA26501MAT55889-24,2026-10-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-799b20295905da44
 dcl-b7ec02c1a237fe6f,Ecovacs,Ecovacs Matter device (certificate CSA2653VMAT56027),Other,reference-record,certified,CSA2653VMAT56027-24,2026-10-14,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b7ec02c1a237fe6f
+dcl-b88766c0bf00b918,Ecovacs,Ecovacs Matter device (certificate CSA2653XMAT56029),Other,reference-record,certified,CSA2653XMAT56029-24,2026-10-14,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b88766c0bf00b918
+dcl-94cebf58190bd279,Ecovacs,Ecovacs Matter device (certificate CSA2653YMAT56030),Other,reference-record,certified,CSA2653YMAT56030-24,2026-10-14,Wi-Fi,,0,https://mattercatalog.com/product/dcl-94cebf58190bd279
+dcl-6a30f3c4a767cf6b,Ecovacs,Ecovacs Matter device (certificate CSA26540MAT56032),Other,reference-record,certified,CSA26540MAT56032-24,2026-10-15,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6a30f3c4a767cf6b
+dcl-094da609170e57ef,Ecovacs,Ecovacs Matter device (certificate CSA26541MAT56033),Other,reference-record,certified,CSA26541MAT56033-24,2026-10-15,Wi-Fi,,0,https://mattercatalog.com/product/dcl-094da609170e57ef
+dcl-3ff33bf98c5210b5,Ecovacs,Ecovacs Matter device (certificate CSA26542MAT56034),Other,reference-record,certified,CSA26542MAT56034-24,2026-10-15,Wi-Fi,,0,https://mattercatalog.com/product/dcl-3ff33bf98c5210b5
 4028816755330339882,Edishine,Edishine Smart Bulb 4 Pack,Lighting,us-product,claimed-unverified,,,Wi-Fi,,1,https://mattercatalog.com/product/4028816755330339882
 dcl-cfd2ba1c2cdaccc9,EGLO Leuchten,EGLO Donut Lamp RGBIC CCT (57195),Lighting,reference-record,certified-model-software,CSA2657IMAT56158-24,2026-10-20,Wi-Fi,,0,https://mattercatalog.com/product/dcl-cfd2ba1c2cdaccc9
 dcl-25372261804df427,EGLO Leuchten,EGLO RGBCCT Light Controller,Lighting,reference-record,certified,CSA263AEMAT53670-24,2026-05-21,Thread,,0,https://mattercatalog.com/product/dcl-25372261804df427
@@ -1070,6 +1079,7 @@ dcl-d5424170b031208b,Ezviz,CS-A3,Hubs,us-product,certified,CSA23K94MAT42595-24,2
 hangzhou-ezviz-network-co-ltd-cs-a5,Ezviz,EZVIZ CS-A5,Other,us-product,certified,CSA25ADAMAT47660-00,,Ethernet,,0,https://mattercatalog.com/product/hangzhou-ezviz-network-co-ltd-cs-a5
 dcl-3d5d24fd8be6b1c0,Ezviz,EZVIZ Smart Door Lock (CS-DL02),Locks,reference-record,certified-model-software,CSA264ZNMAT55875-24,2026-09-29,Thread,,0,https://mattercatalog.com/product/dcl-3d5d24fd8be6b1c0
 dcl-d92d580a32d49d1a,Ezviz,EZVIZ Smart Home Camera (CS-C6c-R106-8G8WFL),Other,reference-record,certified-model-software,CSA263P0MAT54196-50,2026-06-11,Wi-Fi,,0,https://mattercatalog.com/product/dcl-d92d580a32d49d1a
+dcl-cbde6e70fb809f7c,Ezviz,EZVIZ Smart Home Camera (CS-H8c-R220-1Q5WFL-MT),Other,reference-record,certified-model-software,CSA265WJMAT57059-24,2026-11-26,Wi-Fi,,0,https://mattercatalog.com/product/dcl-cbde6e70fb809f7c
 dcl-00040048a43370d1,Ezviz,EZVIZ Wi-Fi Relay,Plugs,reference-record,certified,CSA24337MAT43498-24,2024-06-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-00040048a43370d1
 wifi-smart-plug,Ezviz,EZVIZ WiFi Smart Plug,Plugs,us-product,certified,CSA257EEMAT46912-24,,Wi-Fi,,2,https://mattercatalog.com/product/wifi-smart-plug
 dcl-f32d08c800dd444c,FAMMIX,FAMMIX Connect Hub (FM-GW02),Hubs,reference-record,certified-model-software,CSA261GVMAT51311-00,2026-03-20,Ethernet,,0,https://mattercatalog.com/product/dcl-f32d08c800dd444c
@@ -1126,6 +1136,7 @@ dcl-dc3844622cb3fdce,Freedompro,Freedompro Shutter (WC0201-D),Blinds,reference-r
 dcl-4fbd21f63708219f,Freedompro,Freedompro Shutter (WC0601-E),Blinds,outside-us,certified,CSA23L36MAT42636-24,2023-12-22,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-4fbd21f63708219f
 dcl-13573b6e1df10950,Freedompro,Freedompro Shutter (WC0601-F),Blinds,reference-record,certified,CSA23L37MAT42637-24,2023-12-22,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-13573b6e1df10950
 dcl-f314d9580cbe3e3a,Freedompro,Freedompro SW0901-F Matter Dry Contact Switch,Switches,outside-us,certified,CSA242C8MAT43387-24,2024-05-13,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-f314d9580cbe3e3a
+dcl-826f243ea4e8e2ee,Fugetek,Fugetek Matter device (certificate CSA265WSMAT57068),Other,reference-record,certified,CSA265WSMAT57068-24,2026-11-30,Thread,,0,https://mattercatalog.com/product/dcl-826f243ea4e8e2ee
 shenzhen-fugetek-technologies-ltd-fugetek-smart-remote-switch,Fugetek,Fugetek smart remote switch,Switches,reference-record,certified,CSA25D28MAT48250-24,,,,0,https://mattercatalog.com/product/shenzhen-fugetek-technologies-ltd-fugetek-smart-remote-switch
 7806928173001321537,Fugetek,"Fugetek Smart USB Plug/Switch, 2.4 GHz Wi-Fi",Plugs,us-product,claimed-unverified,,,Wi-Fi,Amazon Alexa,1,https://mattercatalog.com/product/fugetek-smart-usb-plug-switch
 futlight-optoelectronics-colimited-smart-lighting,FUTLIGHT,FUTLIGHT OPTOELECTRONICS CO Smart Lighting,Lighting,reference-record,certified,CSA25FCFMAT48929-24,2025-12-10,Thread,,0,https://mattercatalog.com/product/futlight-optoelectronics-colimited-smart-lighting
@@ -1138,6 +1149,7 @@ dcl-48659dd3e0b5a69f,Geeklink,Geeklink Matter device (certificate CSA24401MAT437
 dcl-6d35bbf9613ef2f4,geo,geo SeeZero Display,Hubs,outside-us,certified,CSA24257MAT43274-24,2024-05-01,Thread,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-6d35bbf9613ef2f4
 dcl-c61fe1c379279305,geo,geo SeeZero Thermostat,Thermostats,outside-us,certified,CSA241B8MAT43115-24,2024-04-04,Thread,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-c61fe1c379279305
 dcl-7b3cacf0a3d9ed75,GerwinMotor,GerwinMotor GM SMART BLIND MOTOR,Blinds,reference-record,certified,CSA264QHMAT55545-24,2026-09-10,Thread,,0,https://mattercatalog.com/product/dcl-7b3cacf0a3d9ed75
+dcl-860286c51a87da9f,Get Lit TX,Get Lit TX Matter device (certificate CSA265VIMAT57022),Other,reference-record,certified,CSA265VIMAT57022-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-860286c51a87da9f
 dcl-d4905e2bfab81f72,Giant,Giant Floor Lamp,Lighting,reference-record,certified,CSA261HLMAT51337-24,2026-03-31,Wi-Fi,,0,https://mattercatalog.com/product/dcl-d4905e2bfab81f72
 dcl-a7464f36b7952e31,GigaDevice,GigaDevice GD32VW553 series MCU,Lighting,reference-record,certified,CSA243D8MAT43659-24,2024-08-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-a7464f36b7952e31
 1687208039009375692,GIRIER,"GIRIER Tuya ZigBee Hub, Smart Wired",Hubs,reference-record,claimed-unverified,,,Thread,Amazon Alexa,0,https://mattercatalog.com/product/1687208039009375692
@@ -1210,11 +1222,11 @@ dcl-2cb0ffb0ce1bd8ce,Govee,"Govee COB Strip Light 2 Pro, 6.56 ft (H1AA2)",Lighti
 dcl-af9548d2cb7d470b,Govee,"Govee COB Strip Light 2, 16.4 ft (H1AB2)",Lighting,us-product,certified-model-software,CSA260HJMAT50039-24,2025-04-09,Wi-Fi,,2,https://mattercatalog.com/product/dcl-af9548d2cb7d470b
 dcl-3f934747b6f62eb1,Govee,"Govee COB Strip Light 2, 32.8 ft (H1AB3)",Lighting,us-product,certified-model-software,CSA260HKMAT50040-24,2025-04-09,Wi-Fi,,2,https://mattercatalog.com/product/dcl-3f934747b6f62eb1
 dcl-5a46e22219bb655b,Govee,"Govee COB Strip Light 2, 9.8 ft (H1AB1)",Lighting,us-product,certified-model-software,CSA260HIMAT50038-24,2025-04-09,Wi-Fi,,2,https://mattercatalog.com/product/dcl-5a46e22219bb655b
-dcl-704b3a929e6a4cf9,Govee,Govee COB Strip Light Pro,Lighting,us-product,certified,CSA241DCMAT43151-24,2024-04-15,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-704b3a929e6a4cf9
+dcl-704b3a929e6a4cf9,Govee,Govee COB Strip Light Pro,Lighting,us-product,certified,CSA241DCMAT43151-24,2024-04-15,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-704b3a929e6a4cf9
 669683697959f71c,Govee,Govee Cone Lights,Lighting,us-product,certified,CSA24360MAT43539-24,2024-06-21,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-cone-lights-h6840
-319bfca00d9ee8d1,Govee,Govee Cone Tree Lights,Lighting,us-product,certified,CSA26111MAT50741-24,2026-02-24,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-cone-tree-lights
+319bfca00d9ee8d1,Govee,Govee Cone Tree Lights,Lighting,us-product,certified,CSA26111MAT50741-24,2026-02-24,Wi-Fi,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/govee-cone-tree-lights
 dcl-b706dc08e5683c52,Govee,Govee Corner Floor Lamp 2 (H807C),Lighting,reference-record,certified-model-software,CSA24361MAT43540-24,2024-06-21,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b706dc08e5683c52
-dcl-ebda7f34022d90a9,Govee,Govee Curtain Lights,Lighting,us-product,certified,CSA2410CMAT42943-24,2024-02-23,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-ebda7f34022d90a9
+dcl-ebda7f34022d90a9,Govee,Govee Curtain Lights,Lighting,us-product,certified,CSA2410CMAT42943-24,2024-02-23,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-ebda7f34022d90a9
 govee-curtain-lights-pro,Govee,Govee Curtain Lights Pro,Lighting,us-product,certified,CSA25485MAT46039-24,2025-07-01,Wi-Fi,,2,https://mattercatalog.com/product/govee-curtain-lights-pro
 dcl-3e842a6f6c903aa0,Govee,Govee Cutain Lights,Lighting,reference-record,certified,CSA2410AMAT42941-24,2024-02-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-3e842a6f6c903aa0
 dcl-47a21e4b1f08bb11,Govee,Govee E12 Smart Candle Light Bulbs B11 450lm (H600B),Lighting,us-product,certified,CSA24428MAT43739-24,2024-08-20,Wi-Fi,Amazon Alexa,1,https://mattercatalog.com/product/dcl-47a21e4b1f08bb11
@@ -1235,7 +1247,7 @@ dcl-85c6dba904e7261a,Govee,Govee Glide Wall Light,Lighting,us-product,certified,
 18125933854257697505,Govee,"Govee H6013 BR30 Wi-Fi Smart Light Bulbs, RGBWW, 850 lm, 6-Pack",Lighting,us-product,certified,CSA24506MAT43961-24,2024-09-12,Wi-Fi,Amazon Alexa; Google Home,1,https://mattercatalog.com/product/govee-h6013-br30-wi-fi-smart-light-bulbs-6-pack
 dcl-dd473057a55366a0,Govee,Govee Holiday Pattern Projector Light (H3860),Lighting,us-product,certified-model-software,CSA261GDMAT51293-24,2026-03-16,Wi-Fi,,2,https://mattercatalog.com/product/dcl-dd473057a55366a0
 govee-holiday-projector-lights,Govee,Govee Holiday Projector Lights,Lighting,us-product,certified,CSA25482MAT46036-24,2025-07-01,Wi-Fi,,2,https://mattercatalog.com/product/govee-holiday-projector-lights
-dcl-73404b28e0382182,Govee,Govee Icicle Lights,Lighting,us-product,certified,CSA2424AMAT43261-24,2024-04-29,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-73404b28e0382182
+dcl-73404b28e0382182,Govee,Govee Icicle Lights,Lighting,us-product,certified,CSA2424AMAT43261-24,2024-04-29,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-73404b28e0382182
 shenzhen-qianyan-technology-ltd-govee-lantern-floor-lamp,Govee,Govee Lantern Floor Lamp,Lighting,us-product,certified,CSA25FCCMAT48926-24,2025-12-10,Wi-Fi,,2,https://mattercatalog.com/product/shenzhen-qianyan-technology-ltd-govee-lantern-floor-lamp
 dcl-8ed714e09c1555a5,Govee,Govee LED Strip Light (H61B1),Lighting,reference-record,certified-model-software,CSA23584MAT41097-24,2023-05-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8ed714e09c1555a5
 dcl-faa2046afbcb9b1e,Govee,Govee LED Strip Light M1(2m/6.56ft) (H61E0),Lighting,reference-record,certified-model-software,CSA22178MAT40178-24,2022-12-14,Wi-Fi,,0,https://mattercatalog.com/product/dcl-faa2046afbcb9b1e
@@ -1255,7 +1267,7 @@ dcl-72c3da267aa87885,Govee,Govee Neon Light,Lighting,reference-record,certified,
 dcl-d9df4912177e8909,Govee,Govee Neon Light for skirting,Lighting,us-product,certified,CSA24196MAT43081-24,2024-03-17,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-d9df4912177e8909
 dcl-a26ace989a8322f2,Govee,Govee Neon Rope Light 2,Lighting,us-product,certified,CSA23C93MAT41803-24,2023-10-25,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-a26ace989a8322f2
 dcl-6ebb0e58c8fce130,Govee,"Govee Neon Rope Light 2, 9.8 ft (H61D3)",Lighting,us-product,certified,CSA23538MAT41051-24,2023-04-27,Wi-Fi,Amazon Alexa,1,https://mattercatalog.com/product/dcl-6ebb0e58c8fce130
-cf2e7b0c1d0a645e,Govee,Govee Net lights,Lighting,us-product,certified,CSA2425DMAT43280-24,2024-05-02,,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/govee-net-lights-h6810
+cf2e7b0c1d0a645e,Govee,Govee Net lights,Lighting,us-product,certified,CSA2425DMAT43280-24,2024-05-02,,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-net-lights-h6810
 govee-outdoor-chromatic-string-lights,Govee,Govee Outdoor Chromatic String Lights,Lighting,us-product,certified,CSA25569MAT46267-24,2025-07-31,Wi-Fi,,2,https://mattercatalog.com/product/govee-outdoor-chromatic-string-lights
 dcl-c0d625acb233d9f8,Govee,Govee Outdoor Classic Wall Light,Lighting,reference-record,certified-model-software,CSA264FAMAT55142-24,2026-08-20,Wi-Fi,,0,https://mattercatalog.com/product/dcl-c0d625acb233d9f8
 a56a6176d5aa83ec,Govee,Govee Outdoor Clear Bulb String Lights,Lighting,us-product,certified,CSA25175MAT45255-24,2025-03-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-outdoor-clear-bulb-string-lights-h7026
@@ -1268,7 +1280,7 @@ dcl-c3a539f3fc6ae075,Govee,Govee Outdoor Flood Light,Lighting,us-product,certifi
 dcl-9b80baf3f684d84e,Govee,Govee Outdoor Flood Light 2,Lighting,us-product,certified,CSA24370MAT43555-24,2024-06-27,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-9b80baf3f684d84e
 dcl-242c27f8020c765d,Govee,Govee Outdoor Frame Dots Lights,Lighting,us-product,certified,CSA2439AMAT43597-24,2024-07-05,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-242c27f8020c765d
 dcl-e9f32466563fa1e9,Govee,"Govee Outdoor Frame Dots Lights, 100 ft (H703B)",Lighting,us-product,certified-model-software,CSA2439CMAT43599-24,2024-07-08,Wi-Fi,Amazon Alexa; Google Home,1,https://mattercatalog.com/product/dcl-e9f32466563fa1e9
-dcl-ede97a873e7934e6,Govee,Govee Outdoor Garden Lights,Lighting,us-product,certified,CSA244C9MAT43900-24,2024-09-09,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-ede97a873e7934e6
+dcl-ede97a873e7934e6,Govee,Govee Outdoor Garden Lights,Lighting,us-product,certified,CSA244C9MAT43900-24,2024-09-09,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-ede97a873e7934e6
 9948453ba96d4d96,Govee,Govee Outdoor Ground Lights 2,Lighting,us-product,certified,CSA25209MAT45403-24,2025-04-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-outdoor-ground-lights-2-h7052
 dcl-f64e63f441aaec42,Govee,Govee Outdoor Lamp Post Light,Lighting,us-product,certified,CSA246CFMAT44418-24,2024-11-12,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-f64e63f441aaec42
 dcl-d0e9b6217bf60113,Govee,Govee Outdoor Laser Light (H3810),Lighting,reference-record,certified-model-software,CSA26469MAT54817-24,2026-08-20,Wi-Fi,,0,https://mattercatalog.com/product/dcl-d0e9b6217bf60113
@@ -1338,7 +1350,7 @@ dcl-8352a1ec98a3c7d3,Govee,Govee Smart Space Heater 2 Lite (11 Inch),Climate,ref
 2593043674649665679,Govee,"Govee Smart Table Lamp 2, Color Changing Bedside Lamp",Lighting,us-product,certified,CSA241ABMAT43102-24,2024-03-27,Wi-Fi,Amazon Alexa,2,https://mattercatalog.com/product/govee-smart-table-lamp-2-h6022
 dcl-d44c727896981164,Govee,Govee Smart Tower Fan 2 Max (42 Inch),Fans,us-product,certified,CSA2419FMAT43090-24,2024-03-20,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-d44c727896981164
 97d2ffd297bc0e1d,Govee,Govee Smart TV Backlight 3S,Lighting,us-product,certified,CSA24197MAT43082-24,2024-03-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/97d2ffd297bc0e1d
-dcl-83a09a2633f765de,Govee,Govee Sphere Net Light (H6350/H6351),Lighting,us-product,certified-model-software,CSA26113MAT50743-24,2026-02-24,Wi-Fi,,2,https://mattercatalog.com/product/dcl-83a09a2633f765de
+dcl-83a09a2633f765de,Govee,Govee Sphere Net Light (H6350/H6351),Lighting,us-product,certified-model-software,CSA26113MAT50743-24,2026-02-24,Wi-Fi,,1,https://mattercatalog.com/product/dcl-83a09a2633f765de
 66b614a4cb1f6c5f,Govee,Govee Square Ceiling Light,Lighting,us-product,certified,CSA250FEMAT45136-24,2025-02-26,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-square-ceiling-light-h60a4
 govee-star-light-projector-cosmos,Govee,Govee Star Light Projector (Cosmos),Lighting,reference-record,certified,CSA25568MAT46266-24,2025-07-30,,,0,https://mattercatalog.com/product/govee-star-light-projector-cosmos
 dcl-800cfde7c970047a,Govee,Govee Star Light Projector (H6093),Lighting,us-product,certified-model-software,CSA243ACMAT43615-24,2024-07-11,Wi-Fi,,1,https://mattercatalog.com/product/dcl-800cfde7c970047a
@@ -1363,7 +1375,7 @@ dcl-7f52d4c134711454,Govee,Govee Table Lamp Classic S (R1741),Lighting,reference
 ac84e71b156e984b,Govee,Govee Tree Floor Lamp,Lighting,us-product,certified,CSA250E8MAT45114-24,2025-02-13,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-tree-floor-lamp-h60b2
 dcl-dd949c594a340b30,Govee,Govee Tri-Zone Galaxy Light Projector,Lighting,us-product,certified-model-software,CSA263W8MAT54456-24,2026-06-24,Wi-Fi,,1,https://mattercatalog.com/product/dcl-dd949c594a340b30
 shenzhen-qianyan-technology-ltd-govee-tv-backlight-3,Govee,Govee TV Backlight 3,Lighting,us-product,certified,CSA25E92MAT48612-24,2025-11-20,Wi-Fi,,2,https://mattercatalog.com/product/shenzhen-qianyan-technology-ltd-govee-tv-backlight-3
-f15611bfa282d427,Govee,Govee TV Backlight 3 Lite,Lighting,us-product,certified,CSA241D4MAT43143-24,2024-04-12,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-tv-backlight-3-lite-h6099
+f15611bfa282d427,Govee,Govee TV Backlight 3 Lite,Lighting,us-product,certified,CSA241D4MAT43143-24,2024-04-12,Wi-Fi,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/govee-tv-backlight-3-lite-h6099
 dcl-2c2d6bd6d0ff67da,Govee,Govee TV Backlight 3 Lite Kit (H605A),Lighting,us-product,certified-model-software,CSA2438BMAT43582-24,2024-06-28,Wi-Fi,,2,https://mattercatalog.com/product/dcl-2c2d6bd6d0ff67da
 govee-tv-backlight-3-pro,Govee,Govee TV Backlight 3 Pro,Lighting,us-product,certified,CSA254B3MAT46085-24,2025-07-14,Wi-Fi,,2,https://mattercatalog.com/product/govee-tv-backlight-3-pro
 f4e12e127f61dee5,Govee,Govee TV Light Bar,Lighting,us-product,certified,CSA26051MAT49589-24,2026-01-25,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/govee-tv-light-bar-h6046
@@ -1373,7 +1385,7 @@ dcl-58ec02d92d926acb,Govee,"Govee Uplighter Floor Lamp, Ripple (H60B0)",Lighting
 dcl-439ec2cfa3f75369,Govee,Govee Wall Light,Lighting,us-product,certified,CSA23553MAT41066-24,2023-05-03,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-439ec2cfa3f75369
 dcl-f125e69a1a93acf3,Govee,Govee Wall Sconce,Lighting,us-product,certified,CSA243FAMAT43693-24,2024-08-13,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,1,https://mattercatalog.com/product/dcl-f125e69a1a93acf3
 dcl-7cc7cdeea64ef53e,Govee,Govee Wall Sconces,Lighting,us-product,certified,CSA23551MAT41064-24,2023-05-02,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-7cc7cdeea64ef53e
-dcl-a383831151d65196,Govee,Govee Wallwash Table Lamp (H1771),Lighting,us-product,certified-model-software,CSA263WCMAT54460-24,2026-06-25,Wi-Fi,,2,https://mattercatalog.com/product/dcl-a383831151d65196
+dcl-a383831151d65196,Govee,Govee Wallwash Table Lamp (H1771),Lighting,us-product,certified-model-software,CSA263WCMAT54460-24,2026-06-25,Wi-Fi,,1,https://mattercatalog.com/product/dcl-a383831151d65196
 18423978708963639339,Graywind,Graywind Motorized Blackout Roller Shades Matter Bundle,Blinds,reference-record,claimed-unverified,,,Thread,,0,https://mattercatalog.com/product/18423978708963639339
 dcl-992979a5b9794713,Grid Connect,Grid Connect 1 Gang Adapter,Plugs,reference-record,certified,CSA263VAMAT54422-24,2026-06-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-992979a5b9794713
 dcl-01470e8c55d64ab9,Grid Connect,Grid Connect 1 Gang GPO,Plugs,reference-record,certified,CSA263VDMAT54425-24,2026-06-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-01470e8c55d64ab9
@@ -1389,6 +1401,7 @@ dcl-8623522bb0b0a04f,Grid Connect,Grid Connect 4 Outlet 4 Switch Powerboard,Plug
 dcl-4be7edb7f8e6b74b,Grid Connect,Grid Connect CCT Light,Lighting,reference-record,certified,CSA262B7MAT52403-24,2026-04-28,Wi-Fi,,0,https://mattercatalog.com/product/dcl-4be7edb7f8e6b74b
 dcl-36d4058ec10b486c,Grid Connect,Grid Connect Digital Strip Light Controller,Lighting,reference-record,certified,CSA2641CMAT54640-24,2026-07-28,Wi-Fi,,0,https://mattercatalog.com/product/dcl-36d4058ec10b486c
 dcl-81b1b2657b86b547,Grid Connect,Grid Connect Fan with Dimmable CCT LED Light,Fans,reference-record,certified,CSA261GLMAT51301-24,2026-03-17,Wi-Fi,,0,https://mattercatalog.com/product/dcl-81b1b2657b86b547
+dcl-df558c7940c72172,Grid Connect,Grid Connect Matter device (certificate CSA265WKMAT57060),Other,reference-record,certified,CSA265WKMAT57060-24,2026-11-30,Ethernet,,0,https://mattercatalog.com/product/dcl-df558c7940c72172
 dcl-57b675e0388f8198,Grid Connect,Grid Connect Rewireable Plug,Plugs,reference-record,certified,CSA263VCMAT54424-24,2026-06-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-57b675e0388f8198
 dcl-4013493086c81fbf,Grid Connect,Grid Connect RGB + W Dimmable LED Lightstrip,Lighting,reference-record,certified,CSA23L73MAT42673-24,2023-12-29,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-4013493086c81fbf
 dcl-fdf4b18389823507,Grid Connect,Grid Connect RGB CCT Dimmable LED A60 Globe,Lighting,us-product,certified,CSA23586MAT41099-24,2023-05-22,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-fdf4b18389823507
@@ -1467,6 +1480,8 @@ dcl-ecdbb27387bb1c61,Harbor Breeze,Harbor Breeze 72-IN BRACKENWELL WHT CFAN (0x1
 dcl-0f509dca177b2900,Harbor Breeze,Harbor Breeze 72-IN HARLAN GOLD CFAN (0x168A0x1900),Fans,reference-record,certified-model-software,CSA265DHMAT56373-24,2026-10-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-0f509dca177b2900
 dcl-6558945a657d3d5b,Harbor Breeze,Harbor Breeze Fan Light - Do Not Use (0x168A0x1601),Fans,reference-record,certified-model-software,CSA264O8MAT55464-24,2026-09-02,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6558945a657d3d5b
 dcl-00bb7f3841dfa45d,Harbor Breeze,Harbor Breeze Uascent Fan Parent (0x168A0x1903),Fans,reference-record,certified-model-software,CSA265DGMAT56372-24,2026-10-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-00bb7f3841dfa45d
+dcl-2c18b28ae1ee365e,HEIMAN,HEIMAN Matter device (certificate CSA265WQMAT57066),Other,reference-record,certified,CSA265WQMAT57066-24,2026-11-30,Wi-Fi,,0,https://mattercatalog.com/product/dcl-2c18b28ae1ee365e
+dcl-420e35dcd0ca5e4c,HEIMAN,HEIMAN Matter device (certificate CSA265WRMAT57067),Other,reference-record,certified,CSA265WRMAT57067-24,2026-11-30,Thread,,0,https://mattercatalog.com/product/dcl-420e35dcd0ca5e4c
 dcl-cef910efa118bd3e,HEIMAN,HEIMAN PREFIRA SMART,Sensors,reference-record,certified,CSA256CEMAT46624-24,2025-09-10,Thread,,0,https://mattercatalog.com/product/dcl-cef910efa118bd3e
 smart-smoke-sensor,HEIMAN,HEIMAN S1-M Smart Smoke Sensor,Sensors,us-product,certified,CSA25593MAT46309-24,,Thread,,1,https://mattercatalog.com/product/smart-smoke-sensor
 b878e96494eec5ba,HEIMAN,HEIMAN S1-TM Smart Smoke Sensor with Temperature & Humidity,Sensors,us-product,certified,CSA260B4MAT49808-24,,Thread,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/heiman-s1-tm-smart-smoke-sensor-with-temperature-and-humidity
@@ -1598,8 +1613,9 @@ dcl-504b318244644c09,Huayu Lian,Huayu Lian Smart Light (F-SB01W),Lighting,refere
 dcl-a9db8d9a456817fe,Huayu Lian,Huayu Lian Smart Switch (F-SS01W),Lighting,reference-record,certified-model-software,CSA241A7MAT43098-24,2024-03-22,Wi-Fi,,0,https://mattercatalog.com/product/dcl-a9db8d9a456817fe
 dcl-e6fdf69891aa47ba,Hugo,Hugo WA 3600 XS CS M,Plugs,outside-us,certified,CSA24818MAT44747-24,2024-12-31,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-e6fdf69891aa47ba
 dcl-fbfdf2d8aa4114ee,Hugo,Hugo WAE 3600 XS01 DE,Plugs,outside-us,certified,CSA2410EMAT42945-24,2024-02-26,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-fbfdf2d8aa4114ee
-3d502fdfc3ee01ea,Hunter,Hunter Fan Co HunterSMART Wall Panel,Fans,us-product,certified,CSA25E0BMAT48477-00,2025-11-13,Ethernet,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/hunter-fan-huntersmart-wall-panel-99982
+3d502fdfc3ee01ea,Hunter,Hunter Fan Co HunterSMART Wall Panel,Fans,us-product,certified,CSA25E0BMAT48477-00,2025-11-13,Ethernet,Apple Home; Amazon Alexa; Google Home,3,https://mattercatalog.com/product/hunter-fan-huntersmart-wall-panel-99982
 hunter-smart-dimmer,Hunter,Hunter Smart Dimmer,Switches,us-product,certified,CSA256C7MAT46617-24,2025-09-09,Wi-Fi,,2,https://mattercatalog.com/product/hunter-smart-dimmer
+dcl-7e79595753d19eac,Hunter,HunterSMART Ceiling Fan and Dimmable Light (K5500-03),Fans,reference-record,certified-model-software,CSA265VKMAT57024-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-7e79595753d19eac
 hunter-fan-co-huntersmart-ceiling-fan-and-light,Hunter,HunterSMART Ceiling Fan and Light,Fans,us-product,certified,CSA25AD5MAT47655-24,2025-10-03,Wi-Fi,,3,https://mattercatalog.com/product/hunter-fan-co-huntersmart-ceiling-fan-and-light
 huntersmart-wall-plug,Hunter,HunterSmart Wall Plug,Plugs,us-product,certified,CSA256C6MAT46616-24,2025-09-09,Wi-Fi,,1,https://mattercatalog.com/product/huntersmart-wall-plug
 dcl-37d382c9d1961629,Hunter Douglas,Hunter Douglas Gateway (1012000283),Blinds,reference-record,certified-model-software,CSA2459BMAT44110-00,2024-09-27,Ethernet,,0,https://mattercatalog.com/product/dcl-37d382c9d1961629
@@ -1941,6 +1957,7 @@ dcl-cc529d0f34fe2ff1,Legrand,Legrand radiant Smart LED Dimmer (WWMRL51WH),Switch
 7068501568296265767,Legrand,"Legrand Wi-fi Outdoor Dual Output Smart Plug, Effortless Setup",Plugs,us-product,certified,CSA241E4MAT43159-24,2024-04-17,Wi-Fi,,2,https://mattercatalog.com/product/legrand-wi-fi-outdoor-dual-output-smart-plug-wwmp31
 2590856157458106089,Legrand,"Legrand Wi-fi Smart Switch, Effortless Setup, Enhanced White",Switches,us-product,certified,CSA243ECMAT43679-24,2024-08-09,Wi-Fi,,2,https://mattercatalog.com/product/legrand-wi-fi-smart-switch-wwmrl10wh
 dcl-d5daf109a825da4a,Legrand Group,Legrand Group Netatmo Smart 2-in-1 Sensor,Sensors,reference-record,certified,CSA23D08MAT41817-24,2023-11-02,Thread,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-d5daf109a825da4a
+dcl-053cc2fb484f2cbf,Lelight,Le Light 15T,Lighting,reference-record,certified,CSA265WEMAT57054-24,2026-11-24,Thread,,0,https://mattercatalog.com/product/dcl-053cc2fb484f2cbf
 dcl-e4d6fbe749e20a45,Lelight,Lelight CCT LIGHT-M,Lighting,reference-record,certified,CSA23D29MAT41838-24,2023-11-07,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-e4d6fbe749e20a45
 dcl-0d7cb793c039a05b,Lelight,Lelight Le Bridge 14BW,Hubs,reference-record,certified,CSA264Z6MAT55858-24,2026-09-22,Ethernet,,0,https://mattercatalog.com/product/dcl-0d7cb793c039a05b
 dcl-f0d894404fd7b18f,Lelight,Lelight LIGHT CCT_M,Lighting,reference-record,certified,CSA23C02MAT41712-24,2023-09-18,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-f0d894404fd7b18f
@@ -2020,7 +2037,7 @@ ca8674feb4ffc733,LIFX,LIFX Ceiling 8”,Lighting,reference-record,certified,CSA2
 dcl-5c65f6e180e80e2a,LIFX,LIFX Color,Lighting,reference-record,certified,CSA264RDMAT55577-24,2026-09-16,,,0,https://mattercatalog.com/product/dcl-5c65f6e180e80e2a
 30599da8fd86638b,LIFX,LIFX Color A19,Lighting,us-product,certified,CSA25BF6MAT47944-24,2025-10-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,4,https://mattercatalog.com/product/lifx-color-a19-l3a19lc08e26us
 feit-electric-company-inc-lifx-color-a21,LIFX,LIFX Color A21,Lighting,us-product,certified,CSA25BEBMAT47933-24,2025-10-17,Wi-Fi,,4,https://mattercatalog.com/product/feit-electric-company-inc-lifx-color-a21
-ab584f9e367f8f4b,LIFX,LIFX Color BR30,Lighting,us-product,certified,CSA25BEFMAT47937-24,2025-10-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/lifx-color-br30
+ab584f9e367f8f4b,LIFX,LIFX Color BR30,Lighting,us-product,certified,CSA25BEFMAT47937-24,2025-10-17,Wi-Fi,Apple Home; Amazon Alexa; Google Home,1,https://mattercatalog.com/product/lifx-color-br30
 feit-electric-company-inc-lifx-color-downlight,LIFX,LIFX Color Downlight,Lighting,reference-record,certified,CSA25BF1MAT47939-24,2025-10-17,,,0,https://mattercatalog.com/product/feit-electric-company-inc-lifx-color-downlight
 d8a029a3638c4607,LIFX,LIFX Color Filament,Lighting,reference-record,certified,CSA25BFFMAT47953-24,2025-10-17,,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/d8a029a3638c4607
 feit-electric-company-inc-lifx-color-filament,LIFX,LIFX Color Filament,Lighting,reference-record,certified,CSA25BFEMAT47952-24,2025-10-17,,,0,https://mattercatalog.com/product/feit-electric-company-inc-lifx-color-filament
@@ -2354,6 +2371,9 @@ dcl-ltech-e6m-ma2-matter-touch-panel,Ltech,Ltech E6M-MA2 Matter Touch Panel,Ligh
 dcl-f49ad346c53d605e,Ltech,Ltech E6M-MA5,Lighting,reference-record,certified,CSA261B5MAT51105-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-f49ad346c53d605e
 dcl-ltech-e6t-ma1-matter-touch-panel,Ltech,Ltech E6T-MA1 Touch Panel,Lighting,us-product,certified,CSA261B2MAT51102-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-ltech-e6t-ma1-matter-touch-panel
 dcl-1e5ac08ec95c84d5,Ltech,Ltech HMA4,Lighting,reference-record,certified,CSA261AZMAT51099-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-1e5ac08ec95c84d5
+dcl-ce538356a25acb16,Ltech,Ltech K1,Plugs,reference-record,certified,CSA265VMMAT57026-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-ce538356a25acb16
+dcl-8fc32b590d2493a7,Ltech,Ltech K2,Plugs,reference-record,certified,CSA265VPMAT57029-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8fc32b590d2493a7
+dcl-09d06b3dec833346,Ltech,Ltech K3,Plugs,reference-record,certified,CSA265VSMAT57032-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-09d06b3dec833346
 dcl-51d668d56a15d99f,Ltech,Ltech KMD1,Lighting,reference-record,certified,CSA261BEMAT51114-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-51d668d56a15d99f
 dcl-118f732a1d4acc9a,Ltech,Ltech KMD2,Lighting,reference-record,certified,CSA261BFMAT51115-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-118f732a1d4acc9a
 dcl-275814324e1e2024,Ltech,Ltech KMD5,Lighting,reference-record,certified,CSA261BGMAT51116-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-275814324e1e2024
@@ -2401,6 +2421,37 @@ dcl-ltech-ma-c5r-matter-led-controller,Ltech,Ltech MA-C5R LED Controller,Lightin
 dcl-5c0e27b3f0f71813,Ltech,Ltech MA1,Lighting,reference-record,certified,CSA2619KMAT51048-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-5c0e27b3f0f71813
 dcl-540e55a9ee783fcc,Ltech,Ltech MA2,Lighting,reference-record,certified,CSA2619LMAT51049-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-540e55a9ee783fcc
 dcl-589b9e43d183b815,Ltech,Ltech MA5,Lighting,reference-record,certified,CSA2619MMAT51050-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-589b9e43d183b815
+dcl-618db92054e1f744,Ltech,Ltech Matter device (certificate CSA265QIMAT56842),Other,reference-record,certified,CSA265QIMAT56842-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-618db92054e1f744
+dcl-90f87f9c8627d49e,Ltech,Ltech Matter device (certificate CSA265QJMAT56843),Other,reference-record,certified,CSA265QJMAT56843-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-90f87f9c8627d49e
+dcl-a86e702211e9ce80,Ltech,Ltech Matter device (certificate CSA265QKMAT56844),Other,reference-record,certified,CSA265QKMAT56844-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-a86e702211e9ce80
+dcl-012fb7cc10eca23b,Ltech,Ltech Matter device (certificate CSA265QLMAT56845),Other,reference-record,certified,CSA265QLMAT56845-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-012fb7cc10eca23b
+dcl-e6d988c576b8b3d9,Ltech,Ltech Matter device (certificate CSA265QMMAT56846),Other,reference-record,certified,CSA265QMMAT56846-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-e6d988c576b8b3d9
+dcl-11130d7bad0cf8f6,Ltech,Ltech Matter device (certificate CSA265QNMAT56847),Other,reference-record,certified,CSA265QNMAT56847-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-11130d7bad0cf8f6
+dcl-99f9af3971ecdca2,Ltech,Ltech Matter device (certificate CSA265QOMAT56848),Other,reference-record,certified,CSA265QOMAT56848-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-99f9af3971ecdca2
+dcl-7104a7c00ed40d64,Ltech,Ltech Matter device (certificate CSA265QPMAT56849),Other,reference-record,certified,CSA265QPMAT56849-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-7104a7c00ed40d64
+dcl-2e60bd35491e0994,Ltech,Ltech Matter device (certificate CSA265QQMAT56850),Other,reference-record,certified,CSA265QQMAT56850-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-2e60bd35491e0994
+dcl-7952bafcfdaca2f2,Ltech,Ltech Matter device (certificate CSA265QRMAT56851),Other,reference-record,certified,CSA265QRMAT56851-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-7952bafcfdaca2f2
+dcl-549d2262cdde42a4,Ltech,Ltech Matter device (certificate CSA265QSMAT56852),Other,reference-record,certified,CSA265QSMAT56852-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-549d2262cdde42a4
+dcl-aa9980ac662e74ea,Ltech,Ltech Matter device (certificate CSA265QTMAT56853),Other,reference-record,certified,CSA265QTMAT56853-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-aa9980ac662e74ea
+dcl-8a508bc4ca12d97a,Ltech,Ltech Matter device (certificate CSA265VLMAT57025),Other,reference-record,certified,CSA265VLMAT57025-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8a508bc4ca12d97a
+dcl-1ebfd2878748401f,Ltech,Ltech Matter device (certificate CSA265VNMAT57027),Other,reference-record,certified,CSA265VNMAT57027-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-1ebfd2878748401f
+dcl-4466cab3e303b20b,Ltech,Ltech Matter device (certificate CSA265VOMAT57028),Other,reference-record,certified,CSA265VOMAT57028-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-4466cab3e303b20b
+dcl-13471d88e9b77ba4,Ltech,Ltech Matter device (certificate CSA265VQMAT57030),Other,reference-record,certified,CSA265VQMAT57030-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-13471d88e9b77ba4
+dcl-e8d3cb499aad2ff9,Ltech,Ltech Matter device (certificate CSA265VRMAT57031),Other,reference-record,certified,CSA265VRMAT57031-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-e8d3cb499aad2ff9
+dcl-27d1a0c2c834a27b,Ltech,Ltech Matter device (certificate CSA265VTMAT57033),Other,reference-record,certified,CSA265VTMAT57033-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-27d1a0c2c834a27b
+dcl-c1a4490e39af7557,Ltech,Ltech Matter device (certificate CSA265VUMAT57034),Other,reference-record,certified,CSA265VUMAT57034-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-c1a4490e39af7557
+dcl-24b0f0c882147426,Ltech,Ltech Matter device (certificate CSA265VVMAT57035),Other,reference-record,certified,CSA265VVMAT57035-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-24b0f0c882147426
+dcl-0c50f696d60bb0c5,Ltech,Ltech Matter device (certificate CSA265VWMAT57036),Other,reference-record,certified,CSA265VWMAT57036-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-0c50f696d60bb0c5
+dcl-226247065e5adc88,Ltech,Ltech Matter device (certificate CSA265VXMAT57037),Other,reference-record,certified,CSA265VXMAT57037-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-226247065e5adc88
+dcl-93259b0841dc9c00,Ltech,Ltech Matter device (certificate CSA265VYMAT57038),Other,reference-record,certified,CSA265VYMAT57038-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-93259b0841dc9c00
+dcl-b4d731d359d6c273,Ltech,Ltech Matter device (certificate CSA265W3MAT57043),Other,reference-record,certified,CSA265W3MAT57043-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b4d731d359d6c273
+dcl-cf349d74328a7cd3,Ltech,Ltech Matter device (certificate CSA265W4MAT57044),Other,reference-record,certified,CSA265W4MAT57044-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-cf349d74328a7cd3
+dcl-896e1f23d3bddaf9,Ltech,Ltech Matter device (certificate CSA265W5MAT57045),Other,reference-record,certified,CSA265W5MAT57045-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-896e1f23d3bddaf9
+dcl-d7a042db5b34b7b7,Ltech,Ltech Matter device (certificate CSA265W6MAT57046),Other,reference-record,certified,CSA265W6MAT57046-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-d7a042db5b34b7b7
+dcl-e12a0aa710e46094,Ltech,Ltech MK1,Plugs,reference-record,certified,CSA265VZMAT57039-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-e12a0aa710e46094
+dcl-6e9c5bd715f4de39,Ltech,Ltech MK2,Plugs,reference-record,certified,CSA265W0MAT57040-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6e9c5bd715f4de39
+dcl-f9808ef44db029b3,Ltech,Ltech MK4,Blinds,reference-record,certified,CSA265QHMAT56841-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-f9808ef44db029b3
+dcl-9be5dd8b3808c6e7,Ltech,Ltech MK5,Plugs,reference-record,certified,CSA265W1MAT57041-24,2026-11-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-9be5dd8b3808c6e7
 dcl-ltech-se-12-100-500-w1ma-led-driver,Ltech,Ltech SE-12-100-500-W1MA LED Driver,Lighting,reference-record,certified,CSA2619NMAT51051-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-ltech-se-12-100-500-w1ma-led-driver
 dcl-ltech-se-12-100-500-w2ma-led-driver,Ltech,Ltech SE-12-100-500-W2MA LED Driver,Lighting,us-product,certified,CSA2619OMAT51052-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-ltech-se-12-100-500-w2ma-led-driver
 dcl-24e5533ac0dad0a7,Ltech,Ltech SE-12-200-800-W2MA,Lighting,reference-record,certified,CSA2619QMAT51054-24,2026-03-02,Thread,,0,https://mattercatalog.com/product/dcl-24e5533ac0dad0a7
@@ -2663,6 +2714,7 @@ dcl-ed2879cb3ce744c0,Morelinks,Morelinks Color Temperature Light D1MLD11,Lightin
 dcl-79b6658635819d60,Morelinks,Morelinks Color Temperature Light D1MLD12,Lighting,reference-record,certified,CSA265IRMAT56563-24,2026-11-04,Thread,,0,https://mattercatalog.com/product/dcl-79b6658635819d60
 dcl-140ae2ced11f3c48,Morelinks,Morelinks Color Temperature Light D1MLD13,Lighting,reference-record,certified,CSA265ISMAT56564-24,2026-11-04,Thread,,0,https://mattercatalog.com/product/dcl-140ae2ced11f3c48
 dcl-41898f2acbf0c307,Morelinks,Morelinks CT light (MTTD1MLD01),Lighting,reference-record,certified-model-software,CSA265IMMAT56558-24,2026-11-04,Thread,,0,https://mattercatalog.com/product/dcl-41898f2acbf0c307
+dcl-d6f9c1bc0e3b49f8,Morelinks,Morelinks Occupancy Sensor,Sensors,reference-record,certified,CSA265W9MAT57049-24,2026-11-24,Thread,,0,https://mattercatalog.com/product/dcl-d6f9c1bc0e3b49f8
 dcl-312d15244fc81a67,Morelinks,Morelinks Smart Switch,Remotes & Buttons,reference-record,certified,CSA265OMMAT56774-24,2026-11-10,Thread,,0,https://mattercatalog.com/product/dcl-312d15244fc81a67
 dcl-4706316e4b50c367,Morelinks,Morelinks Smart Switch C1MLC02,Other,reference-record,certified,CSA265OOMAT56776-24,2026-11-10,Thread,,0,https://mattercatalog.com/product/dcl-4706316e4b50c367
 dcl-b2e7a883260eac4e,Morelinks,Morelinks Smart Switch C1MLC03,Other,reference-record,certified,CSA265OPMAT56777-24,2026-11-10,Thread,,0,https://mattercatalog.com/product/dcl-b2e7a883260eac4e
@@ -2936,6 +2988,9 @@ panasonic-room-air-conditioner,Panasonic,Panasonic Room Air Conditioner,Climate,
 dcl-5ab8fc0ccee83750,PEARL,"PEARL Smarte WiFi LED E27, RGB CCT, 806Lm",Lighting,reference-record,certified,CSA24362MAT43541-24,2024-06-22,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-5ab8fc0ccee83750
 dcl-7f5881a26689406d,PEARL,"PEARL Smarte WLAN Outdoor Steckdose, Energiekostenmesser",Plugs,outside-us,certified,CSA242D2MAT43397-24,2024-05-22,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-7f5881a26689406d
 dcl-7a59fbd2ae878aa1,PEARL,PEARL Smarte WLAN Steckdose mit Energiekostenmesser,Plugs,reference-record,certified,CSA2433CMAT43503-24,2024-06-19,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-7a59fbd2ae878aa1
+dcl-5121044df368fee8,Pergolux,Pergolux Matter device (certificate CSA265WNMAT57063),Other,reference-record,certified,CSA265WNMAT57063-24,2026-12-01,Thread,,0,https://mattercatalog.com/product/dcl-5121044df368fee8
+dcl-70286f190818bdac,Pergolux,Pergolux Matter device (certificate CSA265WOMAT57064),Other,reference-record,certified,CSA265WOMAT57064-24,2026-11-30,Thread,,0,https://mattercatalog.com/product/dcl-70286f190818bdac
+dcl-f7222c48605a16ee,Pergolux,Pergolux Matter device (certificate CSA265WPMAT57065),Other,reference-record,certified,CSA265WPMAT57065-24,2026-11-30,Thread,,0,https://mattercatalog.com/product/dcl-f7222c48605a16ee
 5029ca4b25539817,Pergolux,Pergolux Pergola Controller,Blinds,reference-record,certified,CSA2522FMAT45441-24,2026-09-22,Thread,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/5029ca4b25539817
 dcl-7890bd93289846b3,Pergolux,PERGOLUX Screen Motor Solar Smart,Blinds,reference-record,certified,CSA26067MAT49631-24,2026-01-27,Thread,,0,https://mattercatalog.com/product/dcl-7890bd93289846b3
 dcl-56b164360c00b7db,Phaten,Phaten Smart Color Light,Lighting,reference-record,certified,CSA23K67MAT42568-24,2023-12-18,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-56b164360c00b7db
@@ -3349,11 +3404,15 @@ dcl-0cba5ec4f996c06b,Shelly,Shelly EM Gen4,Plugs,us-product,certified,CSA250DAMA
 dcl-9e35d8d8590d574b,Shelly,Shelly EM MID,Sensors,reference-record,certified,CSA25610MAT46434-24,2025-08-21,Wi-Fi,,0,https://mattercatalog.com/product/dcl-9e35d8d8590d574b
 dcl-a2eec84aeedcd943,Shelly,Shelly EM Mini Gen4,Sensors,us-product,named-product-record,CSA2560AMAT46428-24,2025-08-21,Wi-Fi,,2,https://mattercatalog.com/product/dcl-a2eec84aeedcd943
 dcl-0fca25f397fd5e3c,Shelly,Shelly EM-63 Gen4,Sensors,reference-record,certified,CSA2602WMAT49512-24,2026-01-13,Wi-Fi,,0,https://mattercatalog.com/product/dcl-0fca25f397fd5e3c
-14436164322129201018,Shelly,Shelly Flood Gen4,Sensors,us-product,certified,CSA2542FMAT45953-24,2025-06-30,Wi-Fi,,3,https://mattercatalog.com/product/shelly-flood-gen4
+14436164322129201018,Shelly,Shelly Flood Gen4,Sensors,us-product,certified,CSA2542FMAT45953-24,2025-06-30,Wi-Fi,,2,https://mattercatalog.com/product/shelly-flood-gen4
 dcl-4ebc5e8080aae4f2,Shelly,Shelly Flood S Gen4,Sensors,us-product,certified-model-software,CSA25430MAT45954-24,2025-06-30,Wi-Fi,,2,https://mattercatalog.com/product/dcl-4ebc5e8080aae4f2
 dcl-8a8fb64636c9a804,Shelly,Shelly H&T Gen3,Sensors,us-product,certified,CSA25E93MAT48613-24,2025-11-20,Wi-Fi,,1,https://mattercatalog.com/product/dcl-8a8fb64636c9a804
 dcl-c71ac3c7bad8dae2,Shelly,Shelly H&T Gen4,Other,reference-record,certified,CSA25E94MAT48614-24,2025-11-20,Wi-Fi,,0,https://mattercatalog.com/product/dcl-c71ac3c7bad8dae2
 dcl-bcf11d1b928e852f,Shelly,Shelly H&T Mini Gen4,Other,reference-record,certified,CSA25E96MAT48616-24,2025-11-20,Wi-Fi,,0,https://mattercatalog.com/product/dcl-bcf11d1b928e852f
+dcl-24cc01c42bdb215b,Shelly,Shelly Matter device (certificate CSA26063MAT49627),Other,reference-record,certified,CSA26063MAT49627-24,2026-01-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-24cc01c42bdb215b
+dcl-661219c40330aae7,Shelly,Shelly Matter device (certificate CSA26064MAT49628),Other,reference-record,certified,CSA26064MAT49628-24,2026-01-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-661219c40330aae7
+dcl-0bc3d2d3640f8657,Shelly,Shelly Matter device (certificate CSA26065MAT49629),Other,reference-record,certified,CSA26065MAT49629-24,2026-01-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-0bc3d2d3640f8657
+dcl-ec7d1d9788f97211,Shelly,Shelly Matter device (certificate CSA26066MAT49630),Other,reference-record,certified,CSA26066MAT49630-24,2026-01-27,Wi-Fi,,0,https://mattercatalog.com/product/dcl-ec7d1d9788f97211
 dcl-f81325579f51ee13,Shelly,Shelly Outdoor Plug S Gen3,Plugs,outside-us,certified,CSA246DCMAT44431-24,2024-11-18,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-f81325579f51ee13
 dcl-a2781b3e80d12928,Shelly,Shelly Outdoor Plug S Gen4,Plugs,reference-record,certified,CSA2546DMAT46015-24,2025-07-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-a2781b3e80d12928
 dcl-36ab1e7501cb048f,Shelly,Shelly Plug C Gen4,Plugs,reference-record,certified,CSA25481MAT46035-24,2025-07-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-36ab1e7501cb048f
@@ -3510,7 +3569,7 @@ dcl-757373239f9d80cc,Solity Door lock,Solity Door lock MT-100C,Locks,reference-r
 dcl-4838ec04523b8a47,Solity Door lock,Solity Door lock MT-200C,Locks,reference-record,certified,CSA261GJMAT51299-24,2026-03-16,Thread,,0,https://mattercatalog.com/product/dcl-4838ec04523b8a47
 dcl-326298cc90d35590,Sombra Shades,Sombra Shade Motor,Blinds,reference-record,certified,CSA263YHMAT54537-24,2026-07-08,Thread,,0,https://mattercatalog.com/product/dcl-326298cc90d35590
 13000442491832623347,SONOFF,"M5 Smart Wall Switch, 80/86, Two-Way (lot)",Switches,reference-record,claimed-unverified,,,,,0,https://mattercatalog.com/product/13000442491832623347
-dcl-3ac349c399b8aede,SONOFF,SONOFF Air Quality Monitor (SAWF-08P),Sensors,reference-record,certified-model-software,CSA25596MAT46312-24,2025-08-05,Wi-Fi,,0,https://mattercatalog.com/product/dcl-3ac349c399b8aede
+dcl-3ac349c399b8aede,SONOFF,SONOFF Air Quality Monitor (SAWF-08P),Sensors,us-product,certified-model-software,CSA25596MAT46312-24,2025-08-05,Wi-Fi,,1,https://mattercatalog.com/product/dcl-3ac349c399b8aede
 8538053913857930999,SONOFF,SONOFF AirGuard SAWF-07P,Sensors,us-product,certified-model-software,CSA25595MAT46311-24,2025-08-05,Wi-Fi,,2,https://mattercatalog.com/product/sonoff-airguard-sawf-07p
 shenzhen-sonoff-technologies-co-ltd-basic-din-rail,SONOFF,SONOFF Basic DIN Rail,Other,us-product,certified,CSA26005MAT49413-24,2026-01-05,Wi-Fi,,2,https://mattercatalog.com/product/shenzhen-sonoff-technologies-co-ltd-basic-din-rail
 basic-gen5,SONOFF,SONOFF Basic Gen5,Other,us-product,certified,CSA254E2MAT46132-24,2025-07-22,Wi-Fi,,2,https://mattercatalog.com/product/basic-gen5
@@ -3539,7 +3598,7 @@ dcl-f4bba4e45b359906,SONOFF,SONOFF Power Meter Switch,Plugs,reference-record,cer
 dcl-6a33c08f7c3d798a,SONOFF,SONOFF Power Meter Switch (PRO-4GSP),Plugs,reference-record,certified-model-software,CSA264UNMAT55695-24,2026-09-15,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6a33c08f7c3d798a
 s41s,SONOFF,SONOFF S41s,Plugs,us-product,certified,CSA255AEMAT46336-24,2025-08-18,Wi-Fi,,2,https://mattercatalog.com/product/s41s
 s61s,SONOFF,SONOFF S61s,Plugs,us-product,certified,CSA255ADMAT46335-24,2025-08-17,Wi-Fi,,2,https://mattercatalog.com/product/s61s
-dcl-39e6d99ce1e3d3b5,SONOFF,SONOFF Smart Door/Window Sensor (SNZT-04P),Sensors,reference-record,certified-model-software,CSA2646CMAT54820-24,2026-08-07,Thread,,0,https://mattercatalog.com/product/dcl-39e6d99ce1e3d3b5
+dcl-39e6d99ce1e3d3b5,SONOFF,SONOFF Smart Door/Window Sensor (SNZT-04P),Sensors,us-product,certified-model-software,CSA2646CMAT54820-24,2026-08-07,Thread,,1,https://mattercatalog.com/product/dcl-39e6d99ce1e3d3b5
 dcl-8bcf8f864a6226f6,SONOFF,SONOFF Smart Home Bridge (ZBBridge-PR2),Hubs,reference-record,certified-model-software,CSA2647LMAT54865-24,2026-08-11,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8bcf8f864a6226f6
 dcl-4e450c1d8fa15828,SONOFF,SONOFF Smart Home Security Camera,Other,reference-record,certified,CSA265DSMAT56384-24,2026-10-30,Ethernet,,0,https://mattercatalog.com/product/dcl-4e450c1d8fa15828
 dcl-74743b0c0aad7b75,SONOFF,SONOFF Smart Motion Sensor (SNZT-03P),Sensors,reference-record,certified-model-software,CSA2647MMAT54866-24,2026-08-11,Thread,,0,https://mattercatalog.com/product/dcl-74743b0c0aad7b75
@@ -3675,6 +3734,9 @@ tcl-split-ac,TCL,TCL Split AC,Climate,us-product,certified,CSA2577FMAT46801-24,,
 shenzhen-tcl-new-technology-company-limited-tcl-window-ac,TCL,TCL Window AC,Climate,reference-record,certified,CSA25G3LMAT49107-24,,,,0,https://mattercatalog.com/product/shenzhen-tcl-new-technology-company-limited-tcl-window-ac
 2c5e04034cb00177,Tedee,Tedee GO,Locks,outside-us,certified,CSA260DNMAT49899-24,2026-02-04,Thread,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/2c5e04034cb00177
 96e3740f536eabac,Tedee,Tedee GO2,Locks,outside-us,certified,CSA2606UMAT49654-24,2026-01-29,Thread,Apple Home; Amazon Alexa; Google Home,0,https://mattercatalog.com/product/96e3740f536eabac
+dcl-12dd1a894f71a088,Theta Tech,Theta 1CH Smart Switch (SW-1CH-V01),Switches,reference-record,certified-model-software,CSA265QYMAT56858-24,2026-11-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-12dd1a894f71a088
+dcl-424dfb7e1b0453e1,Theta Tech,Theta 2CH Smart Switch (SW-2CH-V01),Switches,reference-record,certified-model-software,CSA265QZMAT56859-24,2026-11-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-424dfb7e1b0453e1
+dcl-aa1fc24ad6d15fbe,Theta Tech,Theta 3CH Smart Switch (SW-3CH-V01),Switches,reference-record,certified-model-software,CSA265QXMAT56857-24,2026-11-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-aa1fc24ad6d15fbe
 4222616156852721898,Thinkstar,Thinkstar Smart Bulb 4 Pack,Lighting,reference-record,claimed-unverified,,,,Samsung SmartThings,0,https://mattercatalog.com/product/4222616156852721898
 c59744227725d85d,ThirdReality,Smart Mechanical Keyboard MK1,Remotes & Buttons,us-product,certified,CSA2521AMAT45420-24,2025-04-28,Wi-Fi,Apple Home; Amazon Alexa; Google Home,2,https://mattercatalog.com/product/thirdreality-smart-mechanical-keyboard-mk1-3rmk01069m
 dcl-3291a1331a7cd373,ThirdReality,ThirdReality Smart Bridge MZ1,Hubs,us-product,certified,CSA23C97MAT41807-24,2023-10-27,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/dcl-3291a1331a7cd373
@@ -3686,6 +3748,8 @@ dcl-27724dfc7f37ab6d,ThirdReality,ThirdReality Smart Night Light -T,Lighting,us-
 15346792678290835184,ThirdReality,"THIRDREALITY Smart Plug M1, Wi-Fi, Energy Monitoring, 15A (4-pack)",Plugs,us-product,claimed-unverified,,,Wi-Fi,,1,https://mattercatalog.com/product/thirdreality-smart-plug-m1-4-pack
 9900197321645491864,ThirdReality,ThirdReality Smart Plug M3 4-Pack,Plugs,us-product,claimed-unverified,,,Wi-Fi,,2,https://mattercatalog.com/product/thirdreality-smart-plug-m3-4-pack
 dcl-e0f21968cd4562b7,ThirdReality,ThirdReality Smart Plug PM1 (3RSMP01066M),Plugs,reference-record,certified-model-software,CSA25340MAT45714-24,2025-06-05,Wi-Fi,,0,https://mattercatalog.com/product/dcl-e0f21968cd4562b7
+dcl-ad1325e80558a865,ThirdReality,ThirdReality Smart Plug PW10 (3RRW0103M),Plugs,reference-record,certified-model-software,CSA265QFMAT56839-24,2026-11-18,Wi-Fi,,0,https://mattercatalog.com/product/dcl-ad1325e80558a865
+dcl-ea7cc3136c3923c5,ThirdReality,ThirdReality Smart Plug TP1 (3RP01088T),Plugs,reference-record,certified-model-software,CSA265W7MAT57047-24,2026-11-23,Thread,,0,https://mattercatalog.com/product/dcl-ea7cc3136c3923c5
 17527109084805328063,ThirdReality,"Thirdreality Smart Switch Mt1, Over Thread, Retrofit",Switches,us-product,certified,CSA2500CMAT44894-24,2025-01-14,Thread,,2,https://mattercatalog.com/product/thirdreality-smart-switch-mt1-3rss02053mt
 dcl-b28b5301067030d8,ThirdReality,ThirdReality Smart Timer Light TL2,Lighting,us-product,certified-model-software,CSA263AZMAT53691-24,2026-05-26,Wi-Fi,,2,https://mattercatalog.com/product/dcl-b28b5301067030d8
 jiangsu-shushi-technology-co-ltd-smart-waterleak-km1,ThirdReality,THIRDREALITY Smart WaterLeak KM1,Sensors,us-product,certified,CSA25D2BMAT48253-24,2025-11-03,Wi-Fi,,2,https://mattercatalog.com/product/jiangsu-shushi-technology-co-ltd-smart-waterleak-km1
@@ -3767,6 +3831,21 @@ dcl-df84b968e452d8d2,Tuya,Tuya Ceiling fans light driver,Lighting,reference-reco
 dcl-f856cfa0046efb74,Tuya,Tuya Lite,Lighting,reference-record,certified,CSA23395MAT40908-24,2023-04-05,,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,0,https://mattercatalog.com/product/dcl-f856cfa0046efb74
 dcl-8c7ef457bdaa4a7b,Tuya,Tuya Matter device (certificate CSA26578MAT56148),Other,reference-record,certified,CSA26578MAT56148-24,2026-10-19,Thread,,0,https://mattercatalog.com/product/dcl-8c7ef457bdaa4a7b
 dcl-1eae27c20793c958,Tuya,Tuya Matter device (certificate CSA2657AMAT56150),Other,reference-record,certified,CSA2657AMAT56150-24,2026-10-19,Thread,,0,https://mattercatalog.com/product/dcl-1eae27c20793c958
+dcl-044b5aa8ae08d958,Tuya,Tuya Matter device (certificate CSA265WTMAT57069),Other,reference-record,certified,CSA265WTMAT57069-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-044b5aa8ae08d958
+dcl-3f4adbea184ec6e4,Tuya,Tuya Matter device (certificate CSA265WUMAT57070),Other,reference-record,certified,CSA265WUMAT57070-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-3f4adbea184ec6e4
+dcl-dcfd1f8451e39496,Tuya,Tuya Matter device (certificate CSA265WVMAT57071),Other,reference-record,certified,CSA265WVMAT57071-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-dcfd1f8451e39496
+dcl-e78db58d74ac8c55,Tuya,Tuya Matter device (certificate CSA265WWMAT57072),Other,reference-record,certified,CSA265WWMAT57072-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-e78db58d74ac8c55
+dcl-b30637539f44d0f8,Tuya,Tuya Matter device (certificate CSA265WXMAT57073),Other,reference-record,certified,CSA265WXMAT57073-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-b30637539f44d0f8
+dcl-f3c6bdda6b39db01,Tuya,Tuya Matter device (certificate CSA265WYMAT57074),Other,reference-record,certified,CSA265WYMAT57074-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-f3c6bdda6b39db01
+dcl-a8b1ea59b0bbc65d,Tuya,Tuya Matter device (certificate CSA265WZMAT57075),Other,reference-record,certified,CSA265WZMAT57075-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-a8b1ea59b0bbc65d
+dcl-6c9b0aadb7dfef1b,Tuya,Tuya Matter device (certificate CSA265X0MAT57076),Other,reference-record,certified,CSA265X0MAT57076-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6c9b0aadb7dfef1b
+dcl-4ed0f0b8ca0dca4b,Tuya,Tuya Matter device (certificate CSA265X1MAT57077),Other,reference-record,certified,CSA265X1MAT57077-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-4ed0f0b8ca0dca4b
+dcl-8149f7d0c38257c8,Tuya,Tuya Matter device (certificate CSA265X2MAT57078),Other,reference-record,certified,CSA265X2MAT57078-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8149f7d0c38257c8
+dcl-f2ce653aa0d9f46f,Tuya,Tuya Matter device (certificate CSA265X3MAT57079),Other,reference-record,certified,CSA265X3MAT57079-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-f2ce653aa0d9f46f
+dcl-8558c86b204945d8,Tuya,Tuya Matter device (certificate CSA265X4MAT57080),Other,reference-record,certified,CSA265X4MAT57080-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-8558c86b204945d8
+dcl-9ac67b8b152a8afe,Tuya,Tuya Matter device (certificate CSA265X5MAT57081),Other,reference-record,certified,CSA265X5MAT57081-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-9ac67b8b152a8afe
+dcl-c6c8b238fac18024,Tuya,Tuya Matter device (certificate CSA265X6MAT57082),Other,reference-record,certified,CSA265X6MAT57082-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-c6c8b238fac18024
+dcl-9db1fbc7543b0b0f,Tuya,Tuya Matter device (certificate CSA265X7MAT57083),Other,reference-record,certified,CSA265X7MAT57083-24,2026-12-01,Wi-Fi,,0,https://mattercatalog.com/product/dcl-9db1fbc7543b0b0f
 13268677998396562995,Tuya,Tuya Matter Temperature and Humidity Sensor,Sensors,reference-record,claimed-unverified,,,Thread,,0,https://mattercatalog.com/product/13268677998396562995
 2176710721277921572,Tuya,Tuya Matter Wi-Fi Smart Thermostat for Floor Heating and Boiler Control,Thermostats,reference-record,claimed-unverified,,,Wi-Fi,,0,https://mattercatalog.com/product/2176710721277921572
 dcl-1c5773c10a2dfce2,Tuya,Tuya matter_thread_5wayslight,Lighting,reference-record,none,,,,,0,https://mattercatalog.com/product/dcl-1c5773c10a2dfce2
@@ -3993,6 +4072,7 @@ ultraloq-bolt-smart-lock,ULTRALOQ,ULTRALOQ Bolt SE Smart Lock,Locks,us-product,c
 7762741512261605036,ULTRALOQ,"ULTRALOQ Bolt Smart Lock, Built-in Wi-Fi, Over Thread",Locks,unverified-listing,claimed-unverified,,,Thread and Wi-Fi,Apple Home; Amazon Alexa,0,https://mattercatalog.com/product/7762741512261605036
 dcl-92516c6e59906dce,ULTRALOQ,ULTRALOQ Bolt Tap,Locks,reference-record,certified,CSA2610TMAT50733-24,2026-02-20,Thread,,0,https://mattercatalog.com/product/dcl-92516c6e59906dce
 dcl-2ff28e58071bf3d5,ULTRALOQ,ULTRALOQ Latch 5 Pro Smart Lever Lock,Locks,us-product,certified-model-software,CSA2610RMAT50731-24,2026-02-20,Thread,,2,https://mattercatalog.com/product/dcl-2ff28e58071bf3d5
+dcl-1944423c9a2b606d,ULTRALOQ,ULTRALOQ Matter device (certificate CSA265X9MAT57085),Other,reference-record,certified,CSA265X9MAT57085-24,2026-12-01,Thread,,0,https://mattercatalog.com/product/dcl-1944423c9a2b606d
 ultraloq-smart-lock,ULTRALOQ,ULTRALOQ Smart Lock,Locks,reference-record,certified,CSA25554MAT46246-24,2025-07-29,Thread,,0,https://mattercatalog.com/product/ultraloq-smart-lock
 dcl-6b790e3c812c7301,ULTRALOQ,ULTRALOQ U-tec Smart Plug (UU2311-28),Plugs,reference-record,certified-model-software,CSA2424BMAT43262-24,2024-04-29,Wi-Fi,,0,https://mattercatalog.com/product/dcl-6b790e3c812c7301
 dcl-7880fb562c790901,ULTRALOQ,ULTRALOQ Ulticam Smart Security Camera,Other,reference-record,certified,CSA261GTMAT51309-24,2026-03-19,Wi-Fi,,0,https://mattercatalog.com/product/dcl-7880fb562c790901
@@ -4274,7 +4354,7 @@ dcl-48d70da660479da7,Zemismart,Zemismart iFi Smart Switch (ZM806-4),Lighting,ref
 3fb4ec0d1b8a5f90,Zemismart,Zemismart IR Thermostat,Thermostats,us-product,certified,CSA25CE9MAT48187-24,2025-10-23,Wi-Fi,Apple Home; Amazon Alexa; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/zemismart-ir-thermostat-zmcir01
 dcl-7f8c641e9fe0bd65,Zemismart,Zemismart IR Thermostat (ZMSIR02),Thermostats,reference-record,certified-model-software,CSA25CEFMAT48193-24,2025-10-23,Wi-Fi,,0,https://mattercatalog.com/product/dcl-7f8c641e9fe0bd65
 6776114370805526797,Zemismart,"Zemismart Led Filament Bulbs - Smart, Dimmable, And Vintage",Lighting,reference-record,claimed-unverified,,,,Samsung SmartThings,0,https://mattercatalog.com/product/6776114370805526797
-3836893021164455920,Zemismart,"Zemismart M1 Smart Home Hub, Zigbee 3.0 + Thread, White",Hubs,us-product,certified,CSA23593MAT41106-00,2023-05-26,Ethernet,,2,https://mattercatalog.com/product/zemismart-m1-smart-home-hub
+3836893021164455920,Zemismart,"Zemismart M1 Smart Home Hub, Zigbee 3.0 + Thread, White",Hubs,us-product,certified,CSA23593MAT41106-00,2023-05-26,Ethernet,,1,https://mattercatalog.com/product/zemismart-m1-smart-home-hub
 7475953038531890309,Zemismart,Zemismart M6 Zigbee Hub with External Antenna,Hubs,us-product,certified,CSA243D9MAT43660-00,2024-08-01,Ethernet,Apple Home; Google Home; Samsung SmartThings,2,https://mattercatalog.com/product/zemismart-m6-zigbee-hub-with-external-antenna
 11717854429013582035,Zemismart,Zemismart Matter over Wi-Fi Smart Switch US,Switches,unverified-listing,claimed-unverified,,,Wi-Fi,Google Home,0,https://mattercatalog.com/product/11717854429013582035
 17845590561960480371,Zemismart,Zemismart Matter Over WiFi Smart Light Switch Module ZME2,Switches,us-product,certified,CSA23836MAT41349-24,2023-07-12,Wi-Fi,Apple Home,0,https://mattercatalog.com/product/17845590561960480371
@@ -4348,6 +4428,7 @@ zimi-matter-connect,Zimi,Zimi Matter Connect Bridge (ZMC),Hubs,outside-us,certif
 dcl-166ae71dbd81640c,Zimi,Zimi Matter device (certificate CSA265PYMAT56822),Other,reference-record,certified,CSA265PYMAT56822-24,2026-11-17,Thread,,0,https://mattercatalog.com/product/dcl-166ae71dbd81640c
 dcl-74cf27cfd8a33a84,Zimi,Zimi Matter device (certificate CSA265PZMAT56823),Other,reference-record,certified,CSA265PZMAT56823-24,2026-11-17,Thread,,0,https://mattercatalog.com/product/dcl-74cf27cfd8a33a84
 dcl-f36a4a0eefaa343a,Zimi,Zimi Matter device (certificate CSA265Q0MAT56824),Other,reference-record,certified,CSA265Q0MAT56824-24,2026-11-17,Thread,,0,https://mattercatalog.com/product/dcl-f36a4a0eefaa343a
+dcl-72ed413f633ff3d8,Zimi,Zimi Matter device (certificate CSA265Q1MAT56825),Other,reference-record,certified,CSA265Q1MAT56825-24,2026-11-17,Thread,,0,https://mattercatalog.com/product/dcl-72ed413f633ff3d8
 dcl-6597b19ce72070ba,Zimi,"Zimi Smarter Switch (Accessibility), 3 Button",Other,reference-record,certified,CSA265DPMAT56381-24,2026-10-29,Thread,,0,https://mattercatalog.com/product/dcl-6597b19ce72070ba
 dcl-1e956407d8dae14e,Zimi,"Zimi Smarter Switch, 1 Button",Other,reference-record,certified,CSA265DMMAT56378-24,2026-10-29,Thread,,0,https://mattercatalog.com/product/dcl-1e956407d8dae14e
 dcl-23c63718740a982d,Zimi,"Zimi Smarter Switch, 2 Button",Other,reference-record,certified,CSA265DNMAT56379-24,2026-10-29,Thread,,0,https://mattercatalog.com/product/dcl-23c63718740a982d

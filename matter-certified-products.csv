@@ -86,6 +86,7 @@ Amazon,"Amazon Smart A60/E27 Bulb, Dimmable",Lighting,CSA25D23MAT48245-24,2025-1
 Amazon,Amazon Smart Bulb Pro A19 (7RNXA2),Lighting,CSA264ONMAT55479-24,2026-09-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-9bafcb9af4d2688a
 Amazon,Amazon Smart Bulb Pro BR30,Lighting,CSA264OOMAT55480-24,2026-09-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-b4c60d6b0aa06113
 Amazon,Amazon Smart LED Floor Lamp,Lighting,CSA2646FMAT54823-24,2026-08-07,Wi-Fi,no,https://mattercatalog.com/product/dcl-c60853466f5a6a9e
+Amazon,Amazon Smart Plug (CH25PT),Plugs,CSA265WMMAT57062-24,2026-11-30,Wi-Fi,no,https://mattercatalog.com/product/dcl-6c7a3757a7f2544d
 Amazon,Amazon Smart Recessed Downlight Pro,Lighting,CSA264OPMAT55481-24,2026-09-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-cc229b983f224b22
 Amazon Basics,Amazon Basics Smart Ceiling LED light,Lighting,CSA2646HMAT54825-24,2026-08-07,,no,https://mattercatalog.com/product/dcl-ef372574727ed194
 Amazon Basics,Amazon Basics Smart Indoor Plug - Single outlet (CSA certified),Plugs,CSA25171MAT45251-24,2025-03-16,Wi-Fi,no,https://mattercatalog.com/product/dcl-bdb4ce0ac9d5744e
@@ -418,6 +419,7 @@ Bosch,Bosch Radiator Thermostat II [+M],Thermostats,CSA243E0MAT43667-24,2024-08-
 Bosch,Bosch Radiator Thermostat II [+M] PRO,Thermostats,CSA2644NMAT54759-24,2026-08-03,Thread,no,https://mattercatalog.com/product/dcl-185840e59872921f
 Bosch,Bosch SH Bridge,Hubs,CSA24035SWC60152-M2,2024-06-19,,no,https://mattercatalog.com/product/dcl-3a54250d3986e782
 Bosch,Bosch Spotless Cleaning Robot,Robot Vacuums,CSA261BOMAT51124-24,2026-03-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-d9904fc0be7752da
+Bouygues Telecom,Bouygues BboxTV-4B (UIW4084BYT),TVs,CSA25G7VMAT49261-24,2025-12-23,Thread,no,https://mattercatalog.com/product/dcl-61a353c899d354a3
 Bouygues Telecom,Bouygues BboxTV4A,Other,CSA25651MAT46499-24,2025-08-25,Thread,no,https://mattercatalog.com/product/bboxtv4a
 Brel,Brel BEMQ35,Blinds,CSA243E4MAT43671-24,2024-08-05,,no,https://mattercatalog.com/product/dcl-1f827a34a6931bb3
 Brel,Brel BJEM24D-0.8,Blinds,CSA243CAMAT43645-24,2024-07-29,Thread,no,https://mattercatalog.com/product/dcl-0297579191c16688
@@ -855,7 +857,14 @@ Econet Controls,Econet Controls WIFI Relay Controller Board (0000000000000000000
 Ecosense,Ecosense EcoQube Apex (EA200),Sensors,CSA265DRMAT56383-50,2026-10-30,Wi-Fi,no,https://mattercatalog.com/product/dcl-c26a8f5fd12c8f95
 Ecovacs,ECOVACS DEEBOT X2 OMNI Floor Cleaning Robot,Robot Vacuums,CSA24380MAT43571-24,2024-06-28,,no,https://mattercatalog.com/product/1104c9871fd56689
 Ecovacs,Ecovacs Floor Cleaning Robot,Robot Vacuums,CSA25FA6MAT48888-24,,Wi-Fi,yes,https://mattercatalog.com/product/ecovacs-home-service-robotics-co-ltd-floor-cleaning-robot
+Ecovacs,Ecovacs Matter device (certificate CSA264ZUMAT55882),Other,CSA264ZUMAT55882-24,2026-10-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-2ad31a27a3b4169a
+Ecovacs,Ecovacs Matter device (certificate CSA26501MAT55889),Other,CSA26501MAT55889-24,2026-10-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-799b20295905da44
 Ecovacs,Ecovacs Matter device (certificate CSA2653VMAT56027),Other,CSA2653VMAT56027-24,2026-10-14,Wi-Fi,no,https://mattercatalog.com/product/dcl-b7ec02c1a237fe6f
+Ecovacs,Ecovacs Matter device (certificate CSA2653XMAT56029),Other,CSA2653XMAT56029-24,2026-10-14,Wi-Fi,no,https://mattercatalog.com/product/dcl-b88766c0bf00b918
+Ecovacs,Ecovacs Matter device (certificate CSA2653YMAT56030),Other,CSA2653YMAT56030-24,2026-10-14,Wi-Fi,no,https://mattercatalog.com/product/dcl-94cebf58190bd279
+Ecovacs,Ecovacs Matter device (certificate CSA26540MAT56032),Other,CSA26540MAT56032-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-6a30f3c4a767cf6b
+Ecovacs,Ecovacs Matter device (certificate CSA26541MAT56033),Other,CSA26541MAT56033-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-094da609170e57ef
+Ecovacs,Ecovacs Matter device (certificate CSA26542MAT56034),Other,CSA26542MAT56034-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-3ff33bf98c5210b5
 EGLO Leuchten,EGLO Donut Lamp RGBIC CCT (57195),Lighting,CSA2657IMAT56158-24,2026-10-20,Wi-Fi,no,https://mattercatalog.com/product/dcl-cfd2ba1c2cdaccc9
 EGLO Leuchten,EGLO RGBCCT Light Controller,Lighting,CSA263AEMAT53670-24,2026-05-21,Thread,no,https://mattercatalog.com/product/dcl-25372261804df427
 ELEGRP,"ELEGRP MP10 Mini Smart Plug, 15A/1800W, 2.4 GHz Wi-Fi",Plugs,CSA23B14MAT41625-24,2023-08-09,Wi-Fi,yes,https://mattercatalog.com/product/elegrp-mp10-mini-smart-plug
@@ -984,6 +993,7 @@ Ezviz,CS-A3,Hubs,CSA23K94MAT42595-24,2023-12-19,Ethernet,no,https://mattercatalo
 Ezviz,EZVIZ CS-A5,Other,CSA25ADAMAT47660-00,,Ethernet,no,https://mattercatalog.com/product/hangzhou-ezviz-network-co-ltd-cs-a5
 Ezviz,EZVIZ Smart Door Lock (CS-DL02),Locks,CSA264ZNMAT55875-24,2026-09-29,Thread,no,https://mattercatalog.com/product/dcl-3d5d24fd8be6b1c0
 Ezviz,EZVIZ Smart Home Camera (CS-C6c-R106-8G8WFL),Other,CSA263P0MAT54196-50,2026-06-11,Wi-Fi,no,https://mattercatalog.com/product/dcl-d92d580a32d49d1a
+Ezviz,EZVIZ Smart Home Camera (CS-H8c-R220-1Q5WFL-MT),Other,CSA265WJMAT57059-24,2026-11-26,Wi-Fi,no,https://mattercatalog.com/product/dcl-cbde6e70fb809f7c
 Ezviz,EZVIZ Wi-Fi Relay,Plugs,CSA24337MAT43498-24,2024-06-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-00040048a43370d1
 Ezviz,EZVIZ WiFi Smart Plug,Plugs,CSA257EEMAT46912-24,,Wi-Fi,yes,https://mattercatalog.com/product/wifi-smart-plug
 FAMMIX,FAMMIX Connect Hub (FM-GW02),Hubs,CSA261GVMAT51311-00,2026-03-20,Ethernet,no,https://mattercatalog.com/product/dcl-f32d08c800dd444c
@@ -1038,6 +1048,7 @@ Freedompro,Freedompro Shutter (WC0201-D),Blinds,CSA23L35MAT42635-24,2023-12-22,,
 Freedompro,Freedompro Shutter (WC0601-E),Blinds,CSA23L36MAT42636-24,2023-12-22,,no,https://mattercatalog.com/product/dcl-4fbd21f63708219f
 Freedompro,Freedompro Shutter (WC0601-F),Blinds,CSA23L37MAT42637-24,2023-12-22,,no,https://mattercatalog.com/product/dcl-13573b6e1df10950
 Freedompro,Freedompro SW0901-F Matter Dry Contact Switch,Switches,CSA242C8MAT43387-24,2024-05-13,Wi-Fi,no,https://mattercatalog.com/product/dcl-f314d9580cbe3e3a
+Fugetek,Fugetek Matter device (certificate CSA265WSMAT57068),Other,CSA265WSMAT57068-24,2026-11-30,Thread,no,https://mattercatalog.com/product/dcl-826f243ea4e8e2ee
 Fugetek,Fugetek smart remote switch,Switches,CSA25D28MAT48250-24,,,no,https://mattercatalog.com/product/shenzhen-fugetek-technologies-ltd-fugetek-smart-remote-switch
 FUTLIGHT,FUTLIGHT OPTOELECTRONICS CO Smart Lighting,Lighting,CSA25FCFMAT48929-24,2025-12-10,Thread,no,https://mattercatalog.com/product/futlight-optoelectronics-colimited-smart-lighting
 Gamder Electric Appliance,Gamder Electric Appliance Matter device (certificate CSA265PAMAT56798),Other,CSA265PAMAT56798-24,2026-11-13,Wi-Fi,no,https://mattercatalog.com/product/dcl-89e20995d20b801c
@@ -1047,6 +1058,7 @@ Geeklink,Geeklink Matter device (certificate CSA24401MAT43700),Other,CSA24401MAT
 geo,geo SeeZero Display,Hubs,CSA24257MAT43274-24,2024-05-01,Thread,no,https://mattercatalog.com/product/dcl-6d35bbf9613ef2f4
 geo,geo SeeZero Thermostat,Thermostats,CSA241B8MAT43115-24,2024-04-04,Thread,no,https://mattercatalog.com/product/dcl-c61fe1c379279305
 GerwinMotor,GerwinMotor GM SMART BLIND MOTOR,Blinds,CSA264QHMAT55545-24,2026-09-10,Thread,no,https://mattercatalog.com/product/dcl-7b3cacf0a3d9ed75
+Get Lit TX,Get Lit TX Matter device (certificate CSA265VIMAT57022),Other,CSA265VIMAT57022-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-860286c51a87da9f
 Giant,Giant Floor Lamp,Lighting,CSA261HLMAT51337-24,2026-03-31,Wi-Fi,no,https://mattercatalog.com/product/dcl-d4905e2bfab81f72
 GigaDevice,GigaDevice GD32VW553 series MCU,Lighting,CSA243D8MAT43659-24,2024-08-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-a7464f36b7952e31
 Gledopto,Gledopto Smart LED Controller,Lighting,CSA256C5MAT46615-24,2025-09-14,Wi-Fi,yes,https://mattercatalog.com/product/smart-led-controller
@@ -1283,6 +1295,7 @@ Grid Connect,Grid Connect 4 Outlet 4 Switch Powerboard,Plugs,CSA263Y6MAT54526-24
 Grid Connect,Grid Connect CCT Light,Lighting,CSA262B7MAT52403-24,2026-04-28,Wi-Fi,no,https://mattercatalog.com/product/dcl-4be7edb7f8e6b74b
 Grid Connect,Grid Connect Digital Strip Light Controller,Lighting,CSA2641CMAT54640-24,2026-07-28,Wi-Fi,no,https://mattercatalog.com/product/dcl-36d4058ec10b486c
 Grid Connect,Grid Connect Fan with Dimmable CCT LED Light,Fans,CSA261GLMAT51301-24,2026-03-17,Wi-Fi,no,https://mattercatalog.com/product/dcl-81b1b2657b86b547
+Grid Connect,Grid Connect Matter device (certificate CSA265WKMAT57060),Other,CSA265WKMAT57060-24,2026-11-30,Ethernet,no,https://mattercatalog.com/product/dcl-df558c7940c72172
 Grid Connect,Grid Connect Rewireable Plug,Plugs,CSA263VCMAT54424-24,2026-06-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-57b675e0388f8198
 Grid Connect,Grid Connect RGB + W Dimmable LED Lightstrip,Lighting,CSA23L73MAT42673-24,2023-12-29,,no,https://mattercatalog.com/product/dcl-4013493086c81fbf
 Grid Connect,Grid Connect RGB CCT Dimmable LED A60 Globe,Lighting,CSA23586MAT41099-24,2023-05-22,,no,https://mattercatalog.com/product/dcl-fdf4b18389823507
@@ -1355,6 +1368,8 @@ Harbor Breeze,Harbor Breeze 72-IN BRACKENWELL WHT CFAN (0x168A0x1901),Fans,CSA26
 Harbor Breeze,Harbor Breeze 72-IN HARLAN GOLD CFAN (0x168A0x1900),Fans,CSA265DHMAT56373-24,2026-10-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-0f509dca177b2900
 Harbor Breeze,Harbor Breeze Fan Light - Do Not Use (0x168A0x1601),Fans,CSA264O8MAT55464-24,2026-09-02,Wi-Fi,no,https://mattercatalog.com/product/dcl-6558945a657d3d5b
 Harbor Breeze,Harbor Breeze Uascent Fan Parent (0x168A0x1903),Fans,CSA265DGMAT56372-24,2026-10-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-00bb7f3841dfa45d
+HEIMAN,HEIMAN Matter device (certificate CSA265WQMAT57066),Other,CSA265WQMAT57066-24,2026-11-30,Wi-Fi,no,https://mattercatalog.com/product/dcl-2c18b28ae1ee365e
+HEIMAN,HEIMAN Matter device (certificate CSA265WRMAT57067),Other,CSA265WRMAT57067-24,2026-11-30,Thread,no,https://mattercatalog.com/product/dcl-420e35dcd0ca5e4c
 HEIMAN,HEIMAN PREFIRA SMART,Sensors,CSA256CEMAT46624-24,2025-09-10,Thread,no,https://mattercatalog.com/product/dcl-cef910efa118bd3e
 HEIMAN,HEIMAN S1-M Smart Smoke Sensor,Sensors,CSA25593MAT46309-24,,Thread,yes,https://mattercatalog.com/product/smart-smoke-sensor
 HEIMAN,HEIMAN S1-TM Smart Smoke Sensor with Temperature & Humidity,Sensors,CSA260B4MAT49808-24,,Thread,yes,https://mattercatalog.com/product/heiman-s1-tm-smart-smoke-sensor-with-temperature-and-humidity
@@ -1484,6 +1499,7 @@ Hugo,Hugo WA 3600 XS CS M,Plugs,CSA24818MAT44747-24,2024-12-31,,no,https://matte
 Hugo,Hugo WAE 3600 XS01 DE,Plugs,CSA2410EMAT42945-24,2024-02-26,,no,https://mattercatalog.com/product/dcl-fbfdf2d8aa4114ee
 Hunter,Hunter Fan Co HunterSMART Wall Panel,Fans,CSA25E0BMAT48477-00,2025-11-13,Ethernet,yes,https://mattercatalog.com/product/hunter-fan-huntersmart-wall-panel-99982
 Hunter,Hunter Smart Dimmer,Switches,CSA256C7MAT46617-24,2025-09-09,Wi-Fi,yes,https://mattercatalog.com/product/hunter-smart-dimmer
+Hunter,HunterSMART Ceiling Fan and Dimmable Light (K5500-03),Fans,CSA265VKMAT57024-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-7e79595753d19eac
 Hunter,HunterSMART Ceiling Fan and Light,Fans,CSA25AD5MAT47655-24,2025-10-03,Wi-Fi,yes,https://mattercatalog.com/product/hunter-fan-co-huntersmart-ceiling-fan-and-light
 Hunter,HunterSmart Wall Plug,Plugs,CSA256C6MAT46616-24,2025-09-09,Wi-Fi,yes,https://mattercatalog.com/product/huntersmart-wall-plug
 Hunter Douglas,Hunter Douglas Gateway (1012000283),Blinds,CSA2459BMAT44110-00,2024-09-27,Ethernet,no,https://mattercatalog.com/product/dcl-37d382c9d1961629
@@ -1797,6 +1813,7 @@ Legrand,Legrand Smart Plug-In Switch with Wi-Fi (4-Pack),Plugs,CSA24137MAT42986-
 Legrand,"Legrand Wi-fi Outdoor Dual Output Smart Plug, Effortless Setup",Plugs,CSA241E4MAT43159-24,2024-04-17,Wi-Fi,yes,https://mattercatalog.com/product/legrand-wi-fi-outdoor-dual-output-smart-plug-wwmp31
 Legrand,"Legrand Wi-fi Smart Switch, Effortless Setup, Enhanced White",Switches,CSA243ECMAT43679-24,2024-08-09,Wi-Fi,yes,https://mattercatalog.com/product/legrand-wi-fi-smart-switch-wwmrl10wh
 Legrand Group,Legrand Group Netatmo Smart 2-in-1 Sensor,Sensors,CSA23D08MAT41817-24,2023-11-02,Thread,no,https://mattercatalog.com/product/dcl-d5daf109a825da4a
+Lelight,Le Light 15T,Lighting,CSA265WEMAT57054-24,2026-11-24,Thread,no,https://mattercatalog.com/product/dcl-053cc2fb484f2cbf
 Lelight,Lelight CCT LIGHT-M,Lighting,CSA23D29MAT41838-24,2023-11-07,,no,https://mattercatalog.com/product/dcl-e4d6fbe749e20a45
 Lelight,Lelight Le Bridge 14BW,Hubs,CSA264Z6MAT55858-24,2026-09-22,Ethernet,no,https://mattercatalog.com/product/dcl-0d7cb793c039a05b
 Lelight,Lelight LIGHT CCT_M,Lighting,CSA23C02MAT41712-24,2023-09-18,,no,https://mattercatalog.com/product/dcl-f0d894404fd7b18f
@@ -2173,6 +2190,9 @@ Ltech,Ltech E6M-MA2 Matter Touch Panel,Lighting,CSA261B4MAT51104-24,2026-03-02,T
 Ltech,Ltech E6M-MA5,Lighting,CSA261B5MAT51105-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-f49ad346c53d605e
 Ltech,Ltech E6T-MA1 Touch Panel,Lighting,CSA261B2MAT51102-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-ltech-e6t-ma1-matter-touch-panel
 Ltech,Ltech HMA4,Lighting,CSA261AZMAT51099-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-1e5ac08ec95c84d5
+Ltech,Ltech K1,Plugs,CSA265VMMAT57026-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-ce538356a25acb16
+Ltech,Ltech K2,Plugs,CSA265VPMAT57029-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-8fc32b590d2493a7
+Ltech,Ltech K3,Plugs,CSA265VSMAT57032-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-09d06b3dec833346
 Ltech,Ltech KMD1,Lighting,CSA261BEMAT51114-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-51d668d56a15d99f
 Ltech,Ltech KMD2,Lighting,CSA261BFMAT51115-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-118f732a1d4acc9a
 Ltech,Ltech KMD5,Lighting,CSA261BGMAT51116-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-275814324e1e2024
@@ -2220,6 +2240,37 @@ Ltech,Ltech MA-C5R LED Controller,Lighting,CSA2619HMAT51045-24,2026-03-02,Thread
 Ltech,Ltech MA1,Lighting,CSA2619KMAT51048-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-5c0e27b3f0f71813
 Ltech,Ltech MA2,Lighting,CSA2619LMAT51049-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-540e55a9ee783fcc
 Ltech,Ltech MA5,Lighting,CSA2619MMAT51050-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-589b9e43d183b815
+Ltech,Ltech Matter device (certificate CSA265QIMAT56842),Other,CSA265QIMAT56842-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-618db92054e1f744
+Ltech,Ltech Matter device (certificate CSA265QJMAT56843),Other,CSA265QJMAT56843-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-90f87f9c8627d49e
+Ltech,Ltech Matter device (certificate CSA265QKMAT56844),Other,CSA265QKMAT56844-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-a86e702211e9ce80
+Ltech,Ltech Matter device (certificate CSA265QLMAT56845),Other,CSA265QLMAT56845-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-012fb7cc10eca23b
+Ltech,Ltech Matter device (certificate CSA265QMMAT56846),Other,CSA265QMMAT56846-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-e6d988c576b8b3d9
+Ltech,Ltech Matter device (certificate CSA265QNMAT56847),Other,CSA265QNMAT56847-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-11130d7bad0cf8f6
+Ltech,Ltech Matter device (certificate CSA265QOMAT56848),Other,CSA265QOMAT56848-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-99f9af3971ecdca2
+Ltech,Ltech Matter device (certificate CSA265QPMAT56849),Other,CSA265QPMAT56849-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-7104a7c00ed40d64
+Ltech,Ltech Matter device (certificate CSA265QQMAT56850),Other,CSA265QQMAT56850-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-2e60bd35491e0994
+Ltech,Ltech Matter device (certificate CSA265QRMAT56851),Other,CSA265QRMAT56851-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-7952bafcfdaca2f2
+Ltech,Ltech Matter device (certificate CSA265QSMAT56852),Other,CSA265QSMAT56852-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-549d2262cdde42a4
+Ltech,Ltech Matter device (certificate CSA265QTMAT56853),Other,CSA265QTMAT56853-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-aa9980ac662e74ea
+Ltech,Ltech Matter device (certificate CSA265VLMAT57025),Other,CSA265VLMAT57025-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-8a508bc4ca12d97a
+Ltech,Ltech Matter device (certificate CSA265VNMAT57027),Other,CSA265VNMAT57027-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-1ebfd2878748401f
+Ltech,Ltech Matter device (certificate CSA265VOMAT57028),Other,CSA265VOMAT57028-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-4466cab3e303b20b
+Ltech,Ltech Matter device (certificate CSA265VQMAT57030),Other,CSA265VQMAT57030-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-13471d88e9b77ba4
+Ltech,Ltech Matter device (certificate CSA265VRMAT57031),Other,CSA265VRMAT57031-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-e8d3cb499aad2ff9
+Ltech,Ltech Matter device (certificate CSA265VTMAT57033),Other,CSA265VTMAT57033-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-27d1a0c2c834a27b
+Ltech,Ltech Matter device (certificate CSA265VUMAT57034),Other,CSA265VUMAT57034-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-c1a4490e39af7557
+Ltech,Ltech Matter device (certificate CSA265VVMAT57035),Other,CSA265VVMAT57035-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-24b0f0c882147426
+Ltech,Ltech Matter device (certificate CSA265VWMAT57036),Other,CSA265VWMAT57036-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-0c50f696d60bb0c5
+Ltech,Ltech Matter device (certificate CSA265VXMAT57037),Other,CSA265VXMAT57037-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-226247065e5adc88
+Ltech,Ltech Matter device (certificate CSA265VYMAT57038),Other,CSA265VYMAT57038-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-93259b0841dc9c00
+Ltech,Ltech Matter device (certificate CSA265W3MAT57043),Other,CSA265W3MAT57043-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-b4d731d359d6c273
+Ltech,Ltech Matter device (certificate CSA265W4MAT57044),Other,CSA265W4MAT57044-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-cf349d74328a7cd3
+Ltech,Ltech Matter device (certificate CSA265W5MAT57045),Other,CSA265W5MAT57045-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-896e1f23d3bddaf9
+Ltech,Ltech Matter device (certificate CSA265W6MAT57046),Other,CSA265W6MAT57046-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-d7a042db5b34b7b7
+Ltech,Ltech MK1,Plugs,CSA265VZMAT57039-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-e12a0aa710e46094
+Ltech,Ltech MK2,Plugs,CSA265W0MAT57040-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-6e9c5bd715f4de39
+Ltech,Ltech MK4,Blinds,CSA265QHMAT56841-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-f9808ef44db029b3
+Ltech,Ltech MK5,Plugs,CSA265W1MAT57041-24,2026-11-23,Wi-Fi,no,https://mattercatalog.com/product/dcl-9be5dd8b3808c6e7
 Ltech,Ltech SE-12-100-500-W1MA LED Driver,Lighting,CSA2619NMAT51051-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-ltech-se-12-100-500-w1ma-led-driver
 Ltech,Ltech SE-12-100-500-W2MA LED Driver,Lighting,CSA2619OMAT51052-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-ltech-se-12-100-500-w2ma-led-driver
 Ltech,Ltech SE-12-200-800-W2MA,Lighting,CSA2619QMAT51054-24,2026-03-02,Thread,no,https://mattercatalog.com/product/dcl-24e5533ac0dad0a7
@@ -2411,6 +2462,7 @@ Morelinks,Morelinks Color Temperature Light D1MLD11,Lighting,CSA265IQMAT56562-24
 Morelinks,Morelinks Color Temperature Light D1MLD12,Lighting,CSA265IRMAT56563-24,2026-11-04,Thread,no,https://mattercatalog.com/product/dcl-79b6658635819d60
 Morelinks,Morelinks Color Temperature Light D1MLD13,Lighting,CSA265ISMAT56564-24,2026-11-04,Thread,no,https://mattercatalog.com/product/dcl-140ae2ced11f3c48
 Morelinks,Morelinks CT light (MTTD1MLD01),Lighting,CSA265IMMAT56558-24,2026-11-04,Thread,no,https://mattercatalog.com/product/dcl-41898f2acbf0c307
+Morelinks,Morelinks Occupancy Sensor,Sensors,CSA265W9MAT57049-24,2026-11-24,Thread,no,https://mattercatalog.com/product/dcl-d6f9c1bc0e3b49f8
 Morelinks,Morelinks Smart Switch,Remotes & Buttons,CSA265OMMAT56774-24,2026-11-10,Thread,no,https://mattercatalog.com/product/dcl-312d15244fc81a67
 Morelinks,Morelinks Smart Switch C1MLC02,Other,CSA265OOMAT56776-24,2026-11-10,Thread,no,https://mattercatalog.com/product/dcl-4706316e4b50c367
 Morelinks,Morelinks Smart Switch C1MLC03,Other,CSA265OPMAT56777-24,2026-11-10,Thread,no,https://mattercatalog.com/product/dcl-b2e7a883260eac4e
@@ -2647,6 +2699,9 @@ Panasonic,Panasonic Room Air Conditioner,Climate,CSA2584CMAT47006-24,2025-09-26,
 PEARL,"PEARL Smarte WiFi LED E27, RGB CCT, 806Lm",Lighting,CSA24362MAT43541-24,2024-06-22,Wi-Fi,no,https://mattercatalog.com/product/dcl-5ab8fc0ccee83750
 PEARL,"PEARL Smarte WLAN Outdoor Steckdose, Energiekostenmesser",Plugs,CSA242D2MAT43397-24,2024-05-22,,no,https://mattercatalog.com/product/dcl-7f5881a26689406d
 PEARL,PEARL Smarte WLAN Steckdose mit Energiekostenmesser,Plugs,CSA2433CMAT43503-24,2024-06-19,,no,https://mattercatalog.com/product/dcl-7a59fbd2ae878aa1
+Pergolux,Pergolux Matter device (certificate CSA265WNMAT57063),Other,CSA265WNMAT57063-24,2026-12-01,Thread,no,https://mattercatalog.com/product/dcl-5121044df368fee8
+Pergolux,Pergolux Matter device (certificate CSA265WOMAT57064),Other,CSA265WOMAT57064-24,2026-11-30,Thread,no,https://mattercatalog.com/product/dcl-70286f190818bdac
+Pergolux,Pergolux Matter device (certificate CSA265WPMAT57065),Other,CSA265WPMAT57065-24,2026-11-30,Thread,no,https://mattercatalog.com/product/dcl-f7222c48605a16ee
 Pergolux,Pergolux Pergola Controller,Blinds,CSA2522FMAT45441-24,2026-09-22,Thread,no,https://mattercatalog.com/product/5029ca4b25539817
 Pergolux,PERGOLUX Screen Motor Solar Smart,Blinds,CSA26067MAT49631-24,2026-01-27,Thread,no,https://mattercatalog.com/product/dcl-7890bd93289846b3
 Phaten,Phaten Smart Color Light,Lighting,CSA23K67MAT42568-24,2023-12-18,,no,https://mattercatalog.com/product/dcl-56b164360c00b7db
@@ -3030,6 +3085,10 @@ Shelly,Shelly Flood S Gen4,Sensors,CSA25430MAT45954-24,2025-06-30,Wi-Fi,yes,http
 Shelly,Shelly H&T Gen3,Sensors,CSA25E93MAT48613-24,2025-11-20,Wi-Fi,yes,https://mattercatalog.com/product/dcl-8a8fb64636c9a804
 Shelly,Shelly H&T Gen4,Other,CSA25E94MAT48614-24,2025-11-20,Wi-Fi,no,https://mattercatalog.com/product/dcl-c71ac3c7bad8dae2
 Shelly,Shelly H&T Mini Gen4,Other,CSA25E96MAT48616-24,2025-11-20,Wi-Fi,no,https://mattercatalog.com/product/dcl-bcf11d1b928e852f
+Shelly,Shelly Matter device (certificate CSA26063MAT49627),Other,CSA26063MAT49627-24,2026-01-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-24cc01c42bdb215b
+Shelly,Shelly Matter device (certificate CSA26064MAT49628),Other,CSA26064MAT49628-24,2026-01-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-661219c40330aae7
+Shelly,Shelly Matter device (certificate CSA26065MAT49629),Other,CSA26065MAT49629-24,2026-01-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-0bc3d2d3640f8657
+Shelly,Shelly Matter device (certificate CSA26066MAT49630),Other,CSA26066MAT49630-24,2026-01-27,Wi-Fi,no,https://mattercatalog.com/product/dcl-ec7d1d9788f97211
 Shelly,Shelly Outdoor Plug S Gen3,Plugs,CSA246DCMAT44431-24,2024-11-18,,no,https://mattercatalog.com/product/dcl-f81325579f51ee13
 Shelly,Shelly Outdoor Plug S Gen4,Plugs,CSA2546DMAT46015-24,2025-07-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-a2781b3e80d12928
 Shelly,Shelly Plug C Gen4,Plugs,CSA25481MAT46035-24,2025-07-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-36ab1e7501cb048f
@@ -3171,7 +3230,7 @@ SofaBaton,SofaBaton X2 Universal Remote with Hub,Remotes & Buttons,CSA265CWMAT56
 Solity Door lock,Solity Door lock MT-100C,Locks,CSA2448DMAT43840-24,2024-08-28,Thread,no,https://mattercatalog.com/product/dcl-757373239f9d80cc
 Solity Door lock,Solity Door lock MT-200C,Locks,CSA261GJMAT51299-24,2026-03-16,Thread,no,https://mattercatalog.com/product/dcl-4838ec04523b8a47
 Sombra Shades,Sombra Shade Motor,Blinds,CSA263YHMAT54537-24,2026-07-08,Thread,no,https://mattercatalog.com/product/dcl-326298cc90d35590
-SONOFF,SONOFF Air Quality Monitor (SAWF-08P),Sensors,CSA25596MAT46312-24,2025-08-05,Wi-Fi,no,https://mattercatalog.com/product/dcl-3ac349c399b8aede
+SONOFF,SONOFF Air Quality Monitor (SAWF-08P),Sensors,CSA25596MAT46312-24,2025-08-05,Wi-Fi,yes,https://mattercatalog.com/product/dcl-3ac349c399b8aede
 SONOFF,SONOFF AirGuard SAWF-07P,Sensors,CSA25595MAT46311-24,2025-08-05,Wi-Fi,yes,https://mattercatalog.com/product/sonoff-airguard-sawf-07p
 SONOFF,SONOFF Basic DIN Rail,Other,CSA26005MAT49413-24,2026-01-05,Wi-Fi,yes,https://mattercatalog.com/product/shenzhen-sonoff-technologies-co-ltd-basic-din-rail
 SONOFF,SONOFF Basic Gen5,Other,CSA254E2MAT46132-24,2025-07-22,Wi-Fi,yes,https://mattercatalog.com/product/basic-gen5
@@ -3190,7 +3249,7 @@ SONOFF,SONOFF Power Meter Switch,Plugs,CSA263WOMAT54472-24,2026-06-29,Wi-Fi,no,h
 SONOFF,SONOFF Power Meter Switch (PRO-4GSP),Plugs,CSA264UNMAT55695-24,2026-09-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-6a33c08f7c3d798a
 SONOFF,SONOFF S41s,Plugs,CSA255AEMAT46336-24,2025-08-18,Wi-Fi,yes,https://mattercatalog.com/product/s41s
 SONOFF,SONOFF S61s,Plugs,CSA255ADMAT46335-24,2025-08-17,Wi-Fi,yes,https://mattercatalog.com/product/s61s
-SONOFF,SONOFF Smart Door/Window Sensor (SNZT-04P),Sensors,CSA2646CMAT54820-24,2026-08-07,Thread,no,https://mattercatalog.com/product/dcl-39e6d99ce1e3d3b5
+SONOFF,SONOFF Smart Door/Window Sensor (SNZT-04P),Sensors,CSA2646CMAT54820-24,2026-08-07,Thread,yes,https://mattercatalog.com/product/dcl-39e6d99ce1e3d3b5
 SONOFF,SONOFF Smart Home Bridge (ZBBridge-PR2),Hubs,CSA2647LMAT54865-24,2026-08-11,Wi-Fi,no,https://mattercatalog.com/product/dcl-8bcf8f864a6226f6
 SONOFF,SONOFF Smart Home Security Camera,Other,CSA265DSMAT56384-24,2026-10-30,Ethernet,no,https://mattercatalog.com/product/dcl-4e450c1d8fa15828
 SONOFF,SONOFF Smart Motion Sensor (SNZT-03P),Sensors,CSA2647MMAT54866-24,2026-08-11,Thread,no,https://mattercatalog.com/product/dcl-74743b0c0aad7b75
@@ -3314,6 +3373,9 @@ TCL,TCL Window AC,Climate,CSA25G35MAT49091-24,,,no,https://mattercatalog.com/pro
 TCL,TCL Window AC,Climate,CSA25G3LMAT49107-24,,,no,https://mattercatalog.com/product/shenzhen-tcl-new-technology-company-limited-tcl-window-ac
 Tedee,Tedee GO,Locks,CSA260DNMAT49899-24,2026-02-04,Thread,no,https://mattercatalog.com/product/2c5e04034cb00177
 Tedee,Tedee GO2,Locks,CSA2606UMAT49654-24,2026-01-29,Thread,no,https://mattercatalog.com/product/96e3740f536eabac
+Theta Tech,Theta 1CH Smart Switch (SW-1CH-V01),Switches,CSA265QYMAT56858-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-12dd1a894f71a088
+Theta Tech,Theta 2CH Smart Switch (SW-2CH-V01),Switches,CSA265QZMAT56859-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-424dfb7e1b0453e1
+Theta Tech,Theta 3CH Smart Switch (SW-3CH-V01),Switches,CSA265QXMAT56857-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-aa1fc24ad6d15fbe
 ThirdReality,Smart Mechanical Keyboard MK1,Remotes & Buttons,CSA2521AMAT45420-24,2025-04-28,Wi-Fi,yes,https://mattercatalog.com/product/thirdreality-smart-mechanical-keyboard-mk1-3rmk01069m
 ThirdReality,ThirdReality Smart Bridge MZ1,Hubs,CSA23C97MAT41807-24,2023-10-27,Wi-Fi,yes,https://mattercatalog.com/product/dcl-3291a1331a7cd373
 ThirdReality,ThirdReality Smart Color Bulb ML1,Lighting,CSA240AAMAT42845-24,2024-01-29,,no,https://mattercatalog.com/product/dcl-7701f8f68f242347
@@ -3321,6 +3383,8 @@ ThirdReality,Thirdreality Smart Color Night Light,Lighting,CSA23158MAT40671-24,2
 ThirdReality,THIRDREALITY Smart Garage Door Opener,Other,CSA255B1MAT46339-24,2025-08-19,Wi-Fi,yes,https://mattercatalog.com/product/smart-garage-door-opener
 ThirdReality,ThirdReality Smart Night Light -T,Lighting,CSA26031MAT49517-24,2026-01-14,Thread,yes,https://mattercatalog.com/product/dcl-27724dfc7f37ab6d
 ThirdReality,ThirdReality Smart Plug PM1 (3RSMP01066M),Plugs,CSA25340MAT45714-24,2025-06-05,Wi-Fi,no,https://mattercatalog.com/product/dcl-e0f21968cd4562b7
+ThirdReality,ThirdReality Smart Plug PW10 (3RRW0103M),Plugs,CSA265QFMAT56839-24,2026-11-18,Wi-Fi,no,https://mattercatalog.com/product/dcl-ad1325e80558a865
+ThirdReality,ThirdReality Smart Plug TP1 (3RP01088T),Plugs,CSA265W7MAT57047-24,2026-11-23,Thread,no,https://mattercatalog.com/product/dcl-ea7cc3136c3923c5
 ThirdReality,"Thirdreality Smart Switch Mt1, Over Thread, Retrofit",Switches,CSA2500CMAT44894-24,2025-01-14,Thread,yes,https://mattercatalog.com/product/thirdreality-smart-switch-mt1-3rss02053mt
 ThirdReality,ThirdReality Smart Timer Light TL2,Lighting,CSA263AZMAT53691-24,2026-05-26,Wi-Fi,yes,https://mattercatalog.com/product/dcl-b28b5301067030d8
 ThirdReality,THIRDREALITY Smart WaterLeak KM1,Sensors,CSA25D2BMAT48253-24,2025-11-03,Wi-Fi,yes,https://mattercatalog.com/product/jiangsu-shushi-technology-co-ltd-smart-waterleak-km1
@@ -3371,6 +3435,21 @@ Tuya,Tuya Ceiling Fans Light Driver TY-W-FSD-X1,Lighting,CSA25B8CMAT47838-24,,,n
 Tuya,Tuya Lite,Lighting,CSA23395MAT40908-24,2023-04-05,,no,https://mattercatalog.com/product/dcl-f856cfa0046efb74
 Tuya,Tuya Matter device (certificate CSA26578MAT56148),Other,CSA26578MAT56148-24,2026-10-19,Thread,no,https://mattercatalog.com/product/dcl-8c7ef457bdaa4a7b
 Tuya,Tuya Matter device (certificate CSA2657AMAT56150),Other,CSA2657AMAT56150-24,2026-10-19,Thread,no,https://mattercatalog.com/product/dcl-1eae27c20793c958
+Tuya,Tuya Matter device (certificate CSA265WTMAT57069),Other,CSA265WTMAT57069-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-044b5aa8ae08d958
+Tuya,Tuya Matter device (certificate CSA265WUMAT57070),Other,CSA265WUMAT57070-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-3f4adbea184ec6e4
+Tuya,Tuya Matter device (certificate CSA265WVMAT57071),Other,CSA265WVMAT57071-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-dcfd1f8451e39496
+Tuya,Tuya Matter device (certificate CSA265WWMAT57072),Other,CSA265WWMAT57072-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-e78db58d74ac8c55
+Tuya,Tuya Matter device (certificate CSA265WXMAT57073),Other,CSA265WXMAT57073-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-b30637539f44d0f8
+Tuya,Tuya Matter device (certificate CSA265WYMAT57074),Other,CSA265WYMAT57074-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-f3c6bdda6b39db01
+Tuya,Tuya Matter device (certificate CSA265WZMAT57075),Other,CSA265WZMAT57075-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-a8b1ea59b0bbc65d
+Tuya,Tuya Matter device (certificate CSA265X0MAT57076),Other,CSA265X0MAT57076-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-6c9b0aadb7dfef1b
+Tuya,Tuya Matter device (certificate CSA265X1MAT57077),Other,CSA265X1MAT57077-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-4ed0f0b8ca0dca4b
+Tuya,Tuya Matter device (certificate CSA265X2MAT57078),Other,CSA265X2MAT57078-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-8149f7d0c38257c8
+Tuya,Tuya Matter device (certificate CSA265X3MAT57079),Other,CSA265X3MAT57079-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-f2ce653aa0d9f46f
+Tuya,Tuya Matter device (certificate CSA265X4MAT57080),Other,CSA265X4MAT57080-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-8558c86b204945d8
+Tuya,Tuya Matter device (certificate CSA265X5MAT57081),Other,CSA265X5MAT57081-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-9ac67b8b152a8afe
+Tuya,Tuya Matter device (certificate CSA265X6MAT57082),Other,CSA265X6MAT57082-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-c6c8b238fac18024
+Tuya,Tuya Matter device (certificate CSA265X7MAT57083),Other,CSA265X7MAT57083-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-9db1fbc7543b0b0f
 Tuya,Tuya Outdoor Plug,Plugs,CSA24313MAT43462-24,2024-05-31,Wi-Fi,no,https://mattercatalog.com/product/dcl-e5142c37faf3ab33
 Tuya,Tuya Power Metering Switch Module,Sensors,CSA263ZUMAT54586-24,2026-07-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-be61b352b62b7374
 Tuya,Tuya Power statistics socket,Plugs,CSA25944MAT47254-24,2025-09-29,,no,https://mattercatalog.com/product/power-statistics-socket
@@ -3501,6 +3580,7 @@ ULTRALOQ,ULTRALOQ Bolt Pro Smart Deadbolt,Locks,CSA2610QMAT50730-24,2026-02-20,T
 ULTRALOQ,ULTRALOQ Bolt SE Smart Lock,Locks,CSA25553MAT46245-24,2025-07-29,Thread,yes,https://mattercatalog.com/product/ultraloq-bolt-smart-lock
 ULTRALOQ,ULTRALOQ Bolt Tap,Locks,CSA2610TMAT50733-24,2026-02-20,Thread,no,https://mattercatalog.com/product/dcl-92516c6e59906dce
 ULTRALOQ,ULTRALOQ Latch 5 Pro Smart Lever Lock,Locks,CSA2610RMAT50731-24,2026-02-20,Thread,yes,https://mattercatalog.com/product/dcl-2ff28e58071bf3d5
+ULTRALOQ,ULTRALOQ Matter device (certificate CSA265X9MAT57085),Other,CSA265X9MAT57085-24,2026-12-01,Thread,no,https://mattercatalog.com/product/dcl-1944423c9a2b606d
 ULTRALOQ,ULTRALOQ Smart Lock,Locks,CSA25554MAT46246-24,2025-07-29,Thread,no,https://mattercatalog.com/product/ultraloq-smart-lock
 ULTRALOQ,ULTRALOQ U-tec Smart Plug (UU2311-28),Plugs,CSA2424BMAT43262-24,2024-04-29,Wi-Fi,no,https://mattercatalog.com/product/dcl-6b790e3c812c7301
 ULTRALOQ,ULTRALOQ Ulticam Smart Security Camera,Other,CSA261GTMAT51309-24,2026-03-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-7880fb562c790901
@@ -3786,6 +3866,7 @@ Zimi,Zimi Matter Connect Bridge (ZMC),Hubs,CSA25499MAT46059-50,2025-07-08,,no,ht
 Zimi,Zimi Matter device (certificate CSA265PYMAT56822),Other,CSA265PYMAT56822-24,2026-11-17,Thread,no,https://mattercatalog.com/product/dcl-166ae71dbd81640c
 Zimi,Zimi Matter device (certificate CSA265PZMAT56823),Other,CSA265PZMAT56823-24,2026-11-17,Thread,no,https://mattercatalog.com/product/dcl-74cf27cfd8a33a84
 Zimi,Zimi Matter device (certificate CSA265Q0MAT56824),Other,CSA265Q0MAT56824-24,2026-11-17,Thread,no,https://mattercatalog.com/product/dcl-f36a4a0eefaa343a
+Zimi,Zimi Matter device (certificate CSA265Q1MAT56825),Other,CSA265Q1MAT56825-24,2026-11-17,Thread,no,https://mattercatalog.com/product/dcl-72ed413f633ff3d8
 Zimi,"Zimi Smarter Switch (Accessibility), 3 Button",Other,CSA265DPMAT56381-24,2026-10-29,Thread,no,https://mattercatalog.com/product/dcl-6597b19ce72070ba
 Zimi,"Zimi Smarter Switch, 1 Button",Other,CSA265DMMAT56378-24,2026-10-29,Thread,no,https://mattercatalog.com/product/dcl-1e956407d8dae14e
 Zimi,"Zimi Smarter Switch, 2 Button",Other,CSA265DNMAT56379-24,2026-10-29,Thread,no,https://mattercatalog.com/product/dcl-23c63718740a982d
