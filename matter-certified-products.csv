@@ -865,6 +865,8 @@ Ecovacs,Ecovacs Matter device (certificate CSA2653YMAT56030),Other,CSA2653YMAT56
 Ecovacs,Ecovacs Matter device (certificate CSA26540MAT56032),Other,CSA26540MAT56032-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-6a30f3c4a767cf6b
 Ecovacs,Ecovacs Matter device (certificate CSA26541MAT56033),Other,CSA26541MAT56033-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-094da609170e57ef
 Ecovacs,Ecovacs Matter device (certificate CSA26542MAT56034),Other,CSA26542MAT56034-24,2026-10-15,Wi-Fi,no,https://mattercatalog.com/product/dcl-3ff33bf98c5210b5
+Ecovacs,Ecovacs Matter device (certificate CSA265XLMAT57097),Other,CSA265XLMAT57097-24,2026-12-02,Wi-Fi,no,https://mattercatalog.com/product/dcl-4a316615fd109fb8
+Ecovacs,Ecovacs Matter device (certificate CSA265XMMAT57098),Other,CSA265XMMAT57098-24,2026-12-02,Wi-Fi,no,https://mattercatalog.com/product/dcl-84016ef2e42d10f7
 EGLO Leuchten,EGLO Donut Lamp RGBIC CCT (57195),Lighting,CSA2657IMAT56158-24,2026-10-20,Wi-Fi,no,https://mattercatalog.com/product/dcl-cfd2ba1c2cdaccc9
 EGLO Leuchten,EGLO RGBCCT Light Controller,Lighting,CSA263AEMAT53670-24,2026-05-21,Thread,no,https://mattercatalog.com/product/dcl-25372261804df427
 ELEGRP,"ELEGRP MP10 Mini Smart Plug, 15A/1800W, 2.4 GHz Wi-Fi",Plugs,CSA23B14MAT41625-24,2023-08-09,Wi-Fi,yes,https://mattercatalog.com/product/elegrp-mp10-mini-smart-plug
@@ -1062,6 +1064,7 @@ Get Lit TX,Get Lit TX Matter device (certificate CSA265VIMAT57022),Other,CSA265V
 Giant,Giant Floor Lamp,Lighting,CSA261HLMAT51337-24,2026-03-31,Wi-Fi,no,https://mattercatalog.com/product/dcl-d4905e2bfab81f72
 GigaDevice,GigaDevice GD32VW553 series MCU,Lighting,CSA243D8MAT43659-24,2024-08-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-a7464f36b7952e31
 Gledopto,Gledopto Smart LED Controller,Lighting,CSA256C5MAT46615-24,2025-09-14,Wi-Fi,yes,https://mattercatalog.com/product/smart-led-controller
+Global Link,Global Link Matter device (certificate CSA265XKMAT57096),Other,CSA265XKMAT57096-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-84c0dfa41e9341d9
 Global Link,Global Link Ultra Pro G3 (TTLBT-47670-2006),Locks,CSA264QIMAT55546-24,2026-09-10,Thread,no,https://mattercatalog.com/product/dcl-b499bd36e8a1bae1
 Globe Electric Company,Globe CCT Ceiling Fan,Fans,CSA2621VMAT52067-24,2026-04-14,Wi-Fi,no,https://mattercatalog.com/product/dcl-cca9393ae2513d1e
 Globe Electric Company,Globe RGBCCT Light,Lighting,CSA25G2TMAT49079-24,2025-12-17,,no,https://mattercatalog.com/product/82729e15f49bfd75
@@ -1812,6 +1815,16 @@ Legrand,"Legrand Radiant Wi-Fi Smart Plug WWMP10, 15A (1-Pack)",Plugs,CSA24137MA
 Legrand,Legrand Smart Plug-In Switch with Wi-Fi (4-Pack),Plugs,CSA24137MAT42986-24,2024-03-07,Wi-Fi,yes,https://mattercatalog.com/product/legrand-smart-plug-in-switch-with-wi-fi-wwmp10-4-pack
 Legrand,"Legrand Wi-fi Outdoor Dual Output Smart Plug, Effortless Setup",Plugs,CSA241E4MAT43159-24,2024-04-17,Wi-Fi,yes,https://mattercatalog.com/product/legrand-wi-fi-outdoor-dual-output-smart-plug-wwmp31
 Legrand,"Legrand Wi-fi Smart Switch, Effortless Setup, Enhanced White",Switches,CSA243ECMAT43679-24,2024-08-09,Wi-Fi,yes,https://mattercatalog.com/product/legrand-wi-fi-smart-switch-wwmrl10wh
+Legrand Group,Legrand Group Matter device (certificate CSA265XNMAT57099),Other,CSA265XNMAT57099-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-88b30294f95ccbdd
+Legrand Group,Legrand Group Matter device (certificate CSA265XOMAT57100),Other,CSA265XOMAT57100-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-06d723de57c33e76
+Legrand Group,Legrand Group Matter device (certificate CSA265XPMAT57101),Other,CSA265XPMAT57101-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-69e25b99df8f59a6
+Legrand Group,Legrand Group Matter device (certificate CSA265XQMAT57102),Other,CSA265XQMAT57102-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-5910f8a12ea32715
+Legrand Group,Legrand Group Matter device (certificate CSA265XRMAT57103),Other,CSA265XRMAT57103-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-8ce424fcb43e9a93
+Legrand Group,Legrand Group Matter device (certificate CSA265XSMAT57104),Other,CSA265XSMAT57104-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-55251d9e21766fd5
+Legrand Group,Legrand Group Matter device (certificate CSA265XTMAT57105),Other,CSA265XTMAT57105-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-31430ff14b122719
+Legrand Group,Legrand Group Matter device (certificate CSA265XUMAT57106),Other,CSA265XUMAT57106-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-4e7d2434041bcfc4
+Legrand Group,Legrand Group Matter device (certificate CSA265XVMAT57107),Other,CSA265XVMAT57107-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-e1fe30845b6008b9
+Legrand Group,Legrand Group Matter device (certificate CSA265XWMAT57108),Other,CSA265XWMAT57108-24,2026-12-02,Ethernet,no,https://mattercatalog.com/product/dcl-6678d503dfdcb208
 Legrand Group,Legrand Group Netatmo Smart 2-in-1 Sensor,Sensors,CSA23D08MAT41817-24,2023-11-02,Thread,no,https://mattercatalog.com/product/dcl-d5daf109a825da4a
 Lelight,Le Light 15T,Lighting,CSA265WEMAT57054-24,2026-11-24,Thread,no,https://mattercatalog.com/product/dcl-053cc2fb484f2cbf
 Lelight,Lelight CCT LIGHT-M,Lighting,CSA23D29MAT41838-24,2023-11-07,,no,https://mattercatalog.com/product/dcl-e4d6fbe749e20a45
@@ -1912,6 +1925,16 @@ LIFX,LIFX Lightstrip (LC4C1IN) (CSA certified),Lighting,CSA264SNMAT55623-24,2026
 LIFX,LIFX Lightstrip Intl,Lighting,CSA264L1MAT55349-24,2026-08-27,Thread,no,https://mattercatalog.com/product/dcl-61a0cda173c4c8fd
 LIFX,LIFX Lightstrip US,Lighting,CSA264K7MAT55319-24,2026-08-27,Thread,no,https://mattercatalog.com/product/dcl-a2ecef2487b7bcea
 LIFX,LIFX Luna,Lighting,CSA25BE9MAT47931-24,2025-10-17,Wi-Fi,yes,https://mattercatalog.com/product/lifx-luna
+LIFX,LIFX Matter device (certificate CSA265XAMAT57086),Other,CSA265XAMAT57086-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-f7087efbd9c57c42
+LIFX,LIFX Matter device (certificate CSA265XBMAT57087),Other,CSA265XBMAT57087-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-b70f77c510f53e65
+LIFX,LIFX Matter device (certificate CSA265XCMAT57088),Other,CSA265XCMAT57088-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-0af16119f6cb56e3
+LIFX,LIFX Matter device (certificate CSA265XDMAT57089),Other,CSA265XDMAT57089-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-c9ab8506d14155cc
+LIFX,LIFX Matter device (certificate CSA265XEMAT57090),Other,CSA265XEMAT57090-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-0d65d00f65bf1c89
+LIFX,LIFX Matter device (certificate CSA265XFMAT57091),Other,CSA265XFMAT57091-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-6fa27b2d780294e4
+LIFX,LIFX Matter device (certificate CSA265XGMAT57092),Other,CSA265XGMAT57092-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-bde5114ac46a9e35
+LIFX,LIFX Matter device (certificate CSA265XHMAT57093),Other,CSA265XHMAT57093-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-78b22425a352aaaf
+LIFX,LIFX Matter device (certificate CSA265XIMAT57094),Other,CSA265XIMAT57094-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-7f2ddb02ae812b6b
+LIFX,LIFX Matter device (certificate CSA265XJMAT57095),Other,CSA265XJMAT57095-24,2026-12-02,Thread,no,https://mattercatalog.com/product/dcl-c10ac559a53179fd
 LIFX,LIFX Mirror,Lighting,CSA25FB8MAT48906-24,2025-12-10,Wi-Fi,yes,https://mattercatalog.com/product/lifx-mirror
 LIFX,LIFX Modular Light,Lighting,CSA263RZMAT54303-24,2026-06-11,Thread,no,https://mattercatalog.com/product/dcl-8a5fcff51ae997d7
 LIFX,LIFX Neon,Lighting,CSA263S0MAT54304-24,2026-06-11,Thread,no,https://mattercatalog.com/product/dcl-02c4dfe7d5b4f8b0
@@ -2935,6 +2958,136 @@ Quectel,Quectel Door Lock,Locks,CSA263M0MAT54088-24,2026-06-05,Thread,no,https:/
 Quectel,Quectel Extended Color Light (CSA certified),Lighting,CSA23659MAT41172-24,2023-06-22,Wi-Fi,no,https://mattercatalog.com/product/dcl-5f1b0db05e653144
 Quectel,Quectel Fan,Fans,CSA261HOMAT51340-24,2026-04-02,Wi-Fi,no,https://mattercatalog.com/product/dcl-c14278fd27120805
 Quectel,Quectel Fan Light (CSA certified),Fans,CSA261HNMAT51339-24,2026-04-02,Wi-Fi,no,https://mattercatalog.com/product/dcl-38f666376b4cfb13
+Quectel,Quectel Matter device (certificate CSA265XXMAT57109),Other,CSA265XXMAT57109-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0182121c7ca46185
+Quectel,Quectel Matter device (certificate CSA265XYMAT57110),Other,CSA265XYMAT57110-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0f89710a55967897
+Quectel,Quectel Matter device (certificate CSA265XZMAT57111),Other,CSA265XZMAT57111-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8714429722c4282f
+Quectel,Quectel Matter device (certificate CSA265Y0MAT57112),Other,CSA265Y0MAT57112-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-34202a85e8df436b
+Quectel,Quectel Matter device (certificate CSA265Y1MAT57113),Other,CSA265Y1MAT57113-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-d35dfebb2b6b6c35
+Quectel,Quectel Matter device (certificate CSA265Y2MAT57114),Other,CSA265Y2MAT57114-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-92f725877ffbe469
+Quectel,Quectel Matter device (certificate CSA265Y3MAT57115),Other,CSA265Y3MAT57115-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-e0aec457d2d2b094
+Quectel,Quectel Matter device (certificate CSA265Y4MAT57116),Other,CSA265Y4MAT57116-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-53f6fc0a87c0bb16
+Quectel,Quectel Matter device (certificate CSA265Y5MAT57117),Other,CSA265Y5MAT57117-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-7be24e7aead32640
+Quectel,Quectel Matter device (certificate CSA265Y6MAT57118),Other,CSA265Y6MAT57118-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8330ea0dab121cf3
+Quectel,Quectel Matter device (certificate CSA265Y7MAT57119),Other,CSA265Y7MAT57119-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-6ea21f117bf870a9
+Quectel,Quectel Matter device (certificate CSA265Y8MAT57120),Other,CSA265Y8MAT57120-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-c34c725ce14e1881
+Quectel,Quectel Matter device (certificate CSA265Y9MAT57121),Other,CSA265Y9MAT57121-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-95861cedd590ab43
+Quectel,Quectel Matter device (certificate CSA265YAMAT57122),Other,CSA265YAMAT57122-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-95957242e0f9d8dd
+Quectel,Quectel Matter device (certificate CSA265YBMAT57123),Other,CSA265YBMAT57123-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1ab802f3771cf715
+Quectel,Quectel Matter device (certificate CSA265YCMAT57124),Other,CSA265YCMAT57124-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-a6537ec2fd6f49bf
+Quectel,Quectel Matter device (certificate CSA265YDMAT57125),Other,CSA265YDMAT57125-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-cea4cf30502701b1
+Quectel,Quectel Matter device (certificate CSA265YEMAT57126),Other,CSA265YEMAT57126-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-afa6777fec913880
+Quectel,Quectel Matter device (certificate CSA265YFMAT57127),Other,CSA265YFMAT57127-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-9fad28190f96f6a7
+Quectel,Quectel Matter device (certificate CSA265YGMAT57128),Other,CSA265YGMAT57128-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-958df3a41e9a747b
+Quectel,Quectel Matter device (certificate CSA265YHMAT57129),Other,CSA265YHMAT57129-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1e0233e01b120a54
+Quectel,Quectel Matter device (certificate CSA265YIMAT57130),Other,CSA265YIMAT57130-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-7896efe706f8f2a2
+Quectel,Quectel Matter device (certificate CSA265YJMAT57131),Other,CSA265YJMAT57131-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3587ede29438208f
+Quectel,Quectel Matter device (certificate CSA265YKMAT57132),Other,CSA265YKMAT57132-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-552ad54c187d12cd
+Quectel,Quectel Matter device (certificate CSA265YLMAT57133),Other,CSA265YLMAT57133-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f3c417e6c449bad5
+Quectel,Quectel Matter device (certificate CSA265YMMAT57134),Other,CSA265YMMAT57134-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-d2a81cb9f2155044
+Quectel,Quectel Matter device (certificate CSA265YNMAT57135),Other,CSA265YNMAT57135-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-826df1f70b705fd1
+Quectel,Quectel Matter device (certificate CSA265YOMAT57136),Other,CSA265YOMAT57136-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-58123045f40c9303
+Quectel,Quectel Matter device (certificate CSA265YPMAT57137),Other,CSA265YPMAT57137-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-15a1db26bc4a9566
+Quectel,Quectel Matter device (certificate CSA265YQMAT57138),Other,CSA265YQMAT57138-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3420441b15df1329
+Quectel,Quectel Matter device (certificate CSA265YRMAT57139),Other,CSA265YRMAT57139-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-e8910ddf69873403
+Quectel,Quectel Matter device (certificate CSA265YSMAT57140),Other,CSA265YSMAT57140-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0722ec6ccd9367a0
+Quectel,Quectel Matter device (certificate CSA265YTMAT57141),Other,CSA265YTMAT57141-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-67b48cbd4e85b544
+Quectel,Quectel Matter device (certificate CSA265YUMAT57142),Other,CSA265YUMAT57142-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8b8df53270d7a1e7
+Quectel,Quectel Matter device (certificate CSA265YVMAT57143),Other,CSA265YVMAT57143-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1d767c575d90fb81
+Quectel,Quectel Matter device (certificate CSA265YWMAT57144),Other,CSA265YWMAT57144-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-9e615a7a6e9e806a
+Quectel,Quectel Matter device (certificate CSA265YXMAT57145),Other,CSA265YXMAT57145-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-180104de0e1b6b85
+Quectel,Quectel Matter device (certificate CSA265YYMAT57146),Other,CSA265YYMAT57146-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-c79414d022af2d9d
+Quectel,Quectel Matter device (certificate CSA265YZMAT57147),Other,CSA265YZMAT57147-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-56c26d97d777d437
+Quectel,Quectel Matter device (certificate CSA265Z0MAT57148),Other,CSA265Z0MAT57148-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-edcab7faf140dbf3
+Quectel,Quectel Matter device (certificate CSA265Z1MAT57149),Other,CSA265Z1MAT57149-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f293c9ef1029dd5a
+Quectel,Quectel Matter device (certificate CSA265Z2MAT57150),Other,CSA265Z2MAT57150-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ac4a36b3d824cbff
+Quectel,Quectel Matter device (certificate CSA265Z3MAT57151),Other,CSA265Z3MAT57151-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3262528bf46820ca
+Quectel,Quectel Matter device (certificate CSA265Z4MAT57152),Other,CSA265Z4MAT57152-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f42c22b5aa02e7fb
+Quectel,Quectel Matter device (certificate CSA265Z5MAT57153),Other,CSA265Z5MAT57153-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ba9305bdbe6be837
+Quectel,Quectel Matter device (certificate CSA265Z6MAT57154),Other,CSA265Z6MAT57154-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-a1e0aeabcbe924cb
+Quectel,Quectel Matter device (certificate CSA265Z7MAT57155),Other,CSA265Z7MAT57155-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ebf0c1e0f13da986
+Quectel,Quectel Matter device (certificate CSA265Z8MAT57156),Other,CSA265Z8MAT57156-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-b1dbcfc118131ec4
+Quectel,Quectel Matter device (certificate CSA265Z9MAT57157),Other,CSA265Z9MAT57157-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-68c2398ba454ebab
+Quectel,Quectel Matter device (certificate CSA265ZAMAT57158),Other,CSA265ZAMAT57158-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-2a86236844831c1a
+Quectel,Quectel Matter device (certificate CSA265ZBMAT57159),Other,CSA265ZBMAT57159-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0f83ad78e6f8fdd2
+Quectel,Quectel Matter device (certificate CSA265ZCMAT57160),Other,CSA265ZCMAT57160-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f36d84e97fd71acd
+Quectel,Quectel Matter device (certificate CSA265ZDMAT57161),Other,CSA265ZDMAT57161-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-af118e0773a20974
+Quectel,Quectel Matter device (certificate CSA265ZEMAT57162),Other,CSA265ZEMAT57162-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-54db8ecb444adba1
+Quectel,Quectel Matter device (certificate CSA265ZFMAT57163),Other,CSA265ZFMAT57163-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-eeb028b3e113d0ca
+Quectel,Quectel Matter device (certificate CSA265ZGMAT57164),Other,CSA265ZGMAT57164-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ee33cb7373b0b62a
+Quectel,Quectel Matter device (certificate CSA265ZHMAT57165),Other,CSA265ZHMAT57165-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-a6193645e50ea4c9
+Quectel,Quectel Matter device (certificate CSA265ZIMAT57166),Other,CSA265ZIMAT57166-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-a53201c94647fe9d
+Quectel,Quectel Matter device (certificate CSA265ZJMAT57167),Other,CSA265ZJMAT57167-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-b627656a30229a74
+Quectel,Quectel Matter device (certificate CSA265ZKMAT57168),Other,CSA265ZKMAT57168-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8237aaaa1a0d0089
+Quectel,Quectel Matter device (certificate CSA265ZLMAT57169),Other,CSA265ZLMAT57169-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1fb1c101b49b9688
+Quectel,Quectel Matter device (certificate CSA265ZMMAT57170),Other,CSA265ZMMAT57170-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-17ad9bf3efb812d4
+Quectel,Quectel Matter device (certificate CSA265ZNMAT57171),Other,CSA265ZNMAT57171-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ac549a69ad075d60
+Quectel,Quectel Matter device (certificate CSA265ZOMAT57172),Other,CSA265ZOMAT57172-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-25238655df48ee00
+Quectel,Quectel Matter device (certificate CSA265ZPMAT57173),Other,CSA265ZPMAT57173-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-e0b3628b982f3790
+Quectel,Quectel Matter device (certificate CSA265ZQMAT57174),Other,CSA265ZQMAT57174-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0fb29b22efd95deb
+Quectel,Quectel Matter device (certificate CSA265ZRMAT57175),Other,CSA265ZRMAT57175-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-5fbe62c49f5d6ab2
+Quectel,Quectel Matter device (certificate CSA265ZSMAT57176),Other,CSA265ZSMAT57176-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-393b9c43b2cf20b4
+Quectel,Quectel Matter device (certificate CSA265ZTMAT57177),Other,CSA265ZTMAT57177-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-34d2c3d442530a2a
+Quectel,Quectel Matter device (certificate CSA265ZUMAT57178),Other,CSA265ZUMAT57178-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-d386e9356764a895
+Quectel,Quectel Matter device (certificate CSA265ZVMAT57179),Other,CSA265ZVMAT57179-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-afb517bbc1b1ad86
+Quectel,Quectel Matter device (certificate CSA265ZWMAT57180),Other,CSA265ZWMAT57180-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-141ae7dad6991372
+Quectel,Quectel Matter device (certificate CSA265ZXMAT57181),Other,CSA265ZXMAT57181-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-339d72eb368754b3
+Quectel,Quectel Matter device (certificate CSA265ZYMAT57182),Other,CSA265ZYMAT57182-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1210aafe8c34949a
+Quectel,Quectel Matter device (certificate CSA265ZZMAT57183),Other,CSA265ZZMAT57183-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-2373b345c297dc40
+Quectel,Quectel Matter device (certificate CSA26600MAT57184),Other,CSA26600MAT57184-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ba30be839cc04a51
+Quectel,Quectel Matter device (certificate CSA26601MAT57185),Other,CSA26601MAT57185-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f76f4ecdad512a13
+Quectel,Quectel Matter device (certificate CSA26602MAT57186),Other,CSA26602MAT57186-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-85d910e563fb1a2e
+Quectel,Quectel Matter device (certificate CSA26603MAT57187),Other,CSA26603MAT57187-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0575eac53290f324
+Quectel,Quectel Matter device (certificate CSA26604MAT57188),Other,CSA26604MAT57188-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-eb5dee6e8559719a
+Quectel,Quectel Matter device (certificate CSA26605MAT57189),Other,CSA26605MAT57189-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-949622970e3190b7
+Quectel,Quectel Matter device (certificate CSA26606MAT57190),Other,CSA26606MAT57190-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-1c773329420473c1
+Quectel,Quectel Matter device (certificate CSA26607MAT57191),Other,CSA26607MAT57191-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-9cbe0ca0a3f242b1
+Quectel,Quectel Matter device (certificate CSA26608MAT57192),Other,CSA26608MAT57192-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-95c04cd3d43c4c3f
+Quectel,Quectel Matter device (certificate CSA26609MAT57193),Other,CSA26609MAT57193-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-9e8414025d1423d3
+Quectel,Quectel Matter device (certificate CSA2660AMAT57194),Other,CSA2660AMAT57194-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-4c627dfe1ef4625f
+Quectel,Quectel Matter device (certificate CSA2660BMAT57195),Other,CSA2660BMAT57195-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-dc5e6063d11457c2
+Quectel,Quectel Matter device (certificate CSA2660CMAT57196),Other,CSA2660CMAT57196-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3be457911d16a82e
+Quectel,Quectel Matter device (certificate CSA2660DMAT57197),Other,CSA2660DMAT57197-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-7a696fc7ab976b51
+Quectel,Quectel Matter device (certificate CSA2660EMAT57198),Other,CSA2660EMAT57198-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-7a5c21fbc8ab039d
+Quectel,Quectel Matter device (certificate CSA2660FMAT57199),Other,CSA2660FMAT57199-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0a96c7836e9d78da
+Quectel,Quectel Matter device (certificate CSA2660GMAT57200),Other,CSA2660GMAT57200-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-bb96f0c7a6198085
+Quectel,Quectel Matter device (certificate CSA2660HMAT57201),Other,CSA2660HMAT57201-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-20c6ae75bdce91b4
+Quectel,Quectel Matter device (certificate CSA2660IMAT57202),Other,CSA2660IMAT57202-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-4b9677e43b029f5f
+Quectel,Quectel Matter device (certificate CSA2660JMAT57203),Other,CSA2660JMAT57203-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3a80e7a2ae027f8b
+Quectel,Quectel Matter device (certificate CSA2660KMAT57204),Other,CSA2660KMAT57204-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3504ec644d63da29
+Quectel,Quectel Matter device (certificate CSA2660LMAT57205),Other,CSA2660LMAT57205-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f2fe9e4dafe7b51e
+Quectel,Quectel Matter device (certificate CSA2660MMAT57206),Other,CSA2660MMAT57206-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-7c424c4040eaca4e
+Quectel,Quectel Matter device (certificate CSA2660NMAT57207),Other,CSA2660NMAT57207-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-886975b04cca8730
+Quectel,Quectel Matter device (certificate CSA2660OMAT57208),Other,CSA2660OMAT57208-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0e92ccd63f9365b7
+Quectel,Quectel Matter device (certificate CSA2660PMAT57209),Other,CSA2660PMAT57209-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-86d20c828d6be615
+Quectel,Quectel Matter device (certificate CSA2660QMAT57210),Other,CSA2660QMAT57210-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-d9cc5cd4b33390f6
+Quectel,Quectel Matter device (certificate CSA2660RMAT57211),Other,CSA2660RMAT57211-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-123926720d58daea
+Quectel,Quectel Matter device (certificate CSA2660SMAT57212),Other,CSA2660SMAT57212-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-974de488c87a59a8
+Quectel,Quectel Matter device (certificate CSA2660TMAT57213),Other,CSA2660TMAT57213-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-5325d84a325c001d
+Quectel,Quectel Matter device (certificate CSA2660UMAT57214),Other,CSA2660UMAT57214-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-c35c7952fa66ebde
+Quectel,Quectel Matter device (certificate CSA2660VMAT57215),Other,CSA2660VMAT57215-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8105e5f2ef1b326a
+Quectel,Quectel Matter device (certificate CSA2660WMAT57216),Other,CSA2660WMAT57216-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-296f00155a90621f
+Quectel,Quectel Matter device (certificate CSA2660XMAT57217),Other,CSA2660XMAT57217-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-f3ab1715fabf86bd
+Quectel,Quectel Matter device (certificate CSA2660YMAT57218),Other,CSA2660YMAT57218-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-4d47bfeb67c7ddb8
+Quectel,Quectel Matter device (certificate CSA2660ZMAT57219),Other,CSA2660ZMAT57219-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-2ba227a4f97882b5
+Quectel,Quectel Matter device (certificate CSA26610MAT57220),Other,CSA26610MAT57220-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-0d750cdb891772c9
+Quectel,Quectel Matter device (certificate CSA26611MAT57221),Other,CSA26611MAT57221-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-2d5a35dab4fc72fb
+Quectel,Quectel Matter device (certificate CSA26612MAT57222),Other,CSA26612MAT57222-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-88f6a7cfbbc51ca8
+Quectel,Quectel Matter device (certificate CSA26613MAT57223),Other,CSA26613MAT57223-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-5810d7b234c29a68
+Quectel,Quectel Matter device (certificate CSA26614MAT57224),Other,CSA26614MAT57224-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-916883e3fd8fcf0f
+Quectel,Quectel Matter device (certificate CSA26615MAT57225),Other,CSA26615MAT57225-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ac6375d954fcb283
+Quectel,Quectel Matter device (certificate CSA26616MAT57226),Other,CSA26616MAT57226-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-6d7fe53d9d72d737
+Quectel,Quectel Matter device (certificate CSA26617MAT57227),Other,CSA26617MAT57227-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ee3882ca8b657796
+Quectel,Quectel Matter device (certificate CSA26618MAT57228),Other,CSA26618MAT57228-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-5f8726a0001e49e4
+Quectel,Quectel Matter device (certificate CSA26619MAT57229),Other,CSA26619MAT57229-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-8c971ade4cd08564
+Quectel,Quectel Matter device (certificate CSA2661AMAT57230),Other,CSA2661AMAT57230-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-b917140db111f802
+Quectel,Quectel Matter device (certificate CSA2661BMAT57231),Other,CSA2661BMAT57231-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-069cf70ad1ab29fa
+Quectel,Quectel Matter device (certificate CSA2661CMAT57232),Other,CSA2661CMAT57232-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-3bf995873bf78c5c
+Quectel,Quectel Matter device (certificate CSA2661DMAT57233),Other,CSA2661DMAT57233-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-dba166d5bcf358fa
+Quectel,Quectel Matter device (certificate CSA2661EMAT57234),Other,CSA2661EMAT57234-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-b5285da0bdf0dc5b
+Quectel,Quectel Matter device (certificate CSA2661FMAT57235),Other,CSA2661FMAT57235-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-e063505c8a441f49
+Quectel,Quectel Matter device (certificate CSA2661GMAT57236),Other,CSA2661GMAT57236-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-4f94948ee02666e3
+Quectel,Quectel Matter device (certificate CSA2661HMAT57237),Other,CSA2661HMAT57237-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-6f57d568165052a4
+Quectel,Quectel Matter device (certificate CSA2661IMAT57238),Other,CSA2661IMAT57238-24,2026-12-03,Wi-Fi,no,https://mattercatalog.com/product/dcl-ea8b59a0bc2e2fb3
 Quectel,Quectel On Off Light (CSA certified),Lighting,CSA260HRMAT50047-24,2026-03-05,Wi-Fi,no,https://mattercatalog.com/product/dcl-5676904426b3dc9f
 Quectel,Quectel On/Off Plug-in Unit (CSA certified),Sensors,CSA263A6MAT53662-24,2026-05-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-7c47e6b3f95e0fbb
 Rachio,Rachio Smart Landscape Lighting Controller,Lighting,CSA254DFMAT46129-24,2025-07-21,,no,https://mattercatalog.com/product/rachio-smart-landscape-lighting-controller
