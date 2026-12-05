@@ -17,6 +17,12 @@ Certificate IDs and certification dates are public records of the Connectivity S
 - Newly certified products: <https://mattercatalog.com/new>
 - The same files on the site, with the method: <https://mattercatalog.com/open-data>
 
+## Ask it from an AI assistant
+
+The same certification data answers questions through a read-only MCP connector, no sign-in: `https://mattercatalog.com/api/mcp` (Streamable HTTP). Its first tool, `check_matter_certification`, takes a product name, model or CSA certificate ID and returns the matching ledger records. Set-up notes: <https://mattercatalog.com/developers>
+
+[![MatterCatalog MCP connector](https://glama.ai/mcp/connectors/com.mattercatalog/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.mattercatalog/catalog)
+
 ## Updates
 
 These files are copies of the ones published at `https://mattercatalog.com/data/`. They are refreshed from the site after its data run.
