@@ -1602,6 +1602,7 @@ ITIUS,ITIUS E27 RGB+CCT,Lighting,CSA24524MAT43991-24,2024-09-18,Thread,no,https:
 ITIUS,ITIUS Lights,Lighting,CSA257C8MAT46874-24,2025-09-16,Thread,no,https://mattercatalog.com/product/itius-lights
 j5create,j5create JSPAC4430 Matter Smart Plug Power Strip,Plugs,CSA2431EMAT43473-24,2024-06-04,Wi-Fi,yes,https://mattercatalog.com/product/j5create-jspac4430-smart-plug-power-strip
 Jasco,Enbrighten Indoor Plug-in Receiver,Plugs,CSA243B3MAT43622-24,2024-07-16,Wi-Fi,yes,https://mattercatalog.com/product/dcl-60c451bf9ffd7360
+Jasco,Jasco Matter device (certificate CSA2661YMAT57254),Other,CSA2661YMAT57254-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-c5afec4bd40191d9
 Jasco,Jasco ProSeries 1-Outlet Tether Plug-In (81910),Plugs,CSA2418CMAT43071-24,2024-03-15,,no,https://mattercatalog.com/product/dcl-1ccabf6531d5af9b
 Jasco,JascoPro CCT Candelabra Bulb,Lighting,CSA25178MAT45258-24,2025-03-18,,no,https://mattercatalog.com/product/7182dfe23d0f7f1d
 Jashi Gateway,Jashi Gateway PLCP BRIGDE,Hubs,CSA26465MAT54813-00,2026-08-05,Ethernet,no,https://mattercatalog.com/product/dcl-d68b0868302d16b3
@@ -1658,7 +1659,7 @@ Klite,Klite ST64 FIL CCT,Lighting,CSA260F7MAT49955-24,2026-02-04,,no,https://mat
 Klite,Klite WiFi LED Lamp – Full Color,Lighting,CSA253CCMAT45854-24,2025-06-24,Wi-Fi,no,https://mattercatalog.com/product/signify-klite-wifi-led-lamp-full-color
 Klite,Klite WiFi LED Lamp – Tunable White,Lighting,CSA260EKMAT49932-24,,Wi-Fi,no,https://mattercatalog.com/product/978784e12609022d
 Korrus,Korrus OIO-A19 Matter Smart Bulb,Lighting,CSA25338MAT45706-24,2025-06-04,Wi-Fi,yes,https://mattercatalog.com/product/dcl-ee6f4b0749e424e3
-Korrus,Korrus OIO-BR30,Lighting,CSA253AAMAT45820-24,2025-06-13,Wi-Fi,yes,https://mattercatalog.com/product/dcl-168399b1a5a2fdbe
+Korrus,Korrus OIO-BR30,Lighting,CSA253AAMAT45820-24,2025-06-13,Wi-Fi,no,https://mattercatalog.com/product/dcl-168399b1a5a2fdbe
 Kotonic,Kotonic 40ERM,Blinds,CSA2610WMAT50736-24,2026-02-24,,no,https://mattercatalog.com/product/dcl-kotonic-40erm
 Kotonic,Kotonic 40QRM,Blinds,CSA263YSMAT54548-24,2026-07-10,Thread and Wi-Fi,no,https://mattercatalog.com/product/dcl-b580f65f874a23cb
 Kotonic,QM50-M Series,Blinds,CSA250EAMAT45116-24,2025-02-19,,no,https://mattercatalog.com/product/54f0d57f960db368
@@ -1894,7 +1895,7 @@ LIFX,LIFX Candle Intl,Lighting,CSA264KGMAT55328-24,2026-08-27,Thread,no,https://
 LIFX,LIFX Ceiling (LCR15L4W1AU),Lighting,CSA264RPMAT55589-24,2026-09-16,,no,https://mattercatalog.com/product/dcl-39eb6b3fa60ec6c3
 LIFX,LIFX Ceiling (LCR17L4A / LCR19L4A / LCR21L4A),Lighting,CSA263Q4MAT54236-24,2026-06-11,Thread,no,https://mattercatalog.com/product/dcl-6e71e1242afb173f
 LIFX,LIFX Ceiling 13″ (LCR13L4W2),Lighting,CSA25FB4MAT48902-24,2025-12-10,Wi-Fi,yes,https://mattercatalog.com/product/lifx-ceiling-13-lcr13l4w2
-LIFX,LIFX Ceiling 13×26”,Lighting,CSA25C0CMAT47966-24,2025-10-17,,yes,https://mattercatalog.com/product/feit-electric-company-inc-lifx-ceiling-1326
+LIFX,LIFX Ceiling 13×26”,Lighting,CSA25C0CMAT47966-24,2025-10-17,,no,https://mattercatalog.com/product/feit-electric-company-inc-lifx-ceiling-1326
 LIFX,LIFX Ceiling 13×26″ Intl,Lighting,CSA264KEMAT55326-24,2026-08-27,Thread,no,https://mattercatalog.com/product/dcl-66eb79788490c3f2
 LIFX,"LIFX Ceiling 13x26"" (LCR1326L4W2)",Lighting,CSA264KDMAT55325-24,2026-08-27,Thread,no,https://mattercatalog.com/product/dcl-c00a112ac9774853
 LIFX,LIFX Ceiling 15”,Lighting,CSA25C0AMAT47964-24,2025-10-17,,yes,https://mattercatalog.com/product/lifx-ceiling-15
@@ -2193,6 +2194,7 @@ Longan.link,Longan.link Magical.Homes Orbit Series Switch Panel,Plugs,CSA263DSMA
 Longan.link,Longan.link Magical.Homes Plug-in Window Cover,Blinds,CSA241B7MAT43114-24,2024-04-04,Thread,no,https://mattercatalog.com/product/dcl-452792c38b83185c
 Longan.link,Longan.link Magical.Homes Window Cover,Blinds,CSA24053MAT42758-24,2024-01-23,Thread,no,https://mattercatalog.com/product/dcl-b3dbb001b51adae5
 Lorex,Lorex Network Video Recorder,Other,CSA23592MAT41105-24,2023-05-26,,no,https://mattercatalog.com/product/dcl-08ebb5e12b618beb
+Louver-Lite,Louver-Lite Matter device (certificate CSA26620MAT57256),Other,CSA26620MAT57256-24,2026-12-04,Thread,no,https://mattercatalog.com/product/dcl-a68deae737543cd7
 Lowe's,Lowe's 1’x4’ Smart Panel- Full color (Ox16640x0300),Lighting,CSA263AUMAT53686-24,2026-05-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-49d226fa44ec515e
 Lowe's,Lowe's 17’’ Smart Flush Mount - Full Color (Ox16640x0600),Lighting,CSA263ATMAT53685-24,2026-05-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-d5bd842be42d6bfb
 Lowe's,Lowe's A19 Bulb – Full color (Ox16640x0002),Lighting,CSA263ASMAT53684-24,2026-05-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-0418abbfee2202e3
@@ -3156,6 +3158,7 @@ SAMPO,SAMPO outlet,Plugs,CSA263XGMAT54500-24,2026-06-30,Wi-Fi,no,https://matterc
 SAMPO,SAMPO Tunable Light,Lighting,CSA263XMMAT54506-24,2026-07-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-d4c8837b7bbef67b
 Samraj,Samraj smart bulb (MALLI01CA60),Lighting,CSA23D27MAT41836-24,2023-11-07,Wi-Fi,no,https://mattercatalog.com/product/dcl-cdf24568dad3fa9c
 Samsung,Samsung AI Home KIT,Other,CSA25691MAT46563-24,2025-08-27,,no,https://mattercatalog.com/product/ai-home-kit
+Samsung,Samsung Presence Sensor (IC60001-PSC01),Sensors,CSA2661KMAT57240-24,2026-12-03,Thread,no,https://mattercatalog.com/product/dcl-2129b6204317e5d5
 Sandstrom,Sandstrom Wi-Fi Smart Plug,Plugs,CSA25E35MAT48519-24,2025-12-01,Wi-Fi,no,https://mattercatalog.com/product/a70c13bb28117fc8
 Sandstrom,Sandstrom Wi-Fi Smart Plug (2433D10000028),Plugs,CSA243AEMAT43617-24,2024-07-12,Wi-Fi,no,https://mattercatalog.com/product/dcl-e9f5f62491f5dd96
 Savant Company,GE Lighting Dual Socket Smart Plug (CPLGID2BLW1MS),Plugs,CSA264ZOMAT55876-24,2026-09-29,Wi-Fi,no,https://mattercatalog.com/product/dcl-000e9b842848fd5b
@@ -3526,6 +3529,7 @@ TCL,TCL Window AC,Climate,CSA25G35MAT49091-24,,,no,https://mattercatalog.com/pro
 TCL,TCL Window AC,Climate,CSA25G3LMAT49107-24,,,no,https://mattercatalog.com/product/shenzhen-tcl-new-technology-company-limited-tcl-window-ac
 Tedee,Tedee GO,Locks,CSA260DNMAT49899-24,2026-02-04,Thread,no,https://mattercatalog.com/product/2c5e04034cb00177
 Tedee,Tedee GO2,Locks,CSA2606UMAT49654-24,2026-01-29,Thread,no,https://mattercatalog.com/product/96e3740f536eabac
+The Shadery,The Shadery Matter device (certificate CSA2661JMAT57239),Other,CSA2661JMAT57239-24,2026-12-03,Thread,no,https://mattercatalog.com/product/dcl-799db3537888bf41
 Theta Tech,Theta 1CH Smart Switch (SW-1CH-V01),Switches,CSA265QYMAT56858-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-12dd1a894f71a088
 Theta Tech,Theta 2CH Smart Switch (SW-2CH-V01),Switches,CSA265QZMAT56859-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-424dfb7e1b0453e1
 Theta Tech,Theta 3CH Smart Switch (SW-3CH-V01),Switches,CSA265QXMAT56857-24,2026-11-19,Wi-Fi,no,https://mattercatalog.com/product/dcl-aa1fc24ad6d15fbe
@@ -3603,6 +3607,19 @@ Tuya,Tuya Matter device (certificate CSA265X4MAT57080),Other,CSA265X4MAT57080-24
 Tuya,Tuya Matter device (certificate CSA265X5MAT57081),Other,CSA265X5MAT57081-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-9ac67b8b152a8afe
 Tuya,Tuya Matter device (certificate CSA265X6MAT57082),Other,CSA265X6MAT57082-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-c6c8b238fac18024
 Tuya,Tuya Matter device (certificate CSA265X7MAT57083),Other,CSA265X7MAT57083-24,2026-12-01,Wi-Fi,no,https://mattercatalog.com/product/dcl-9db1fbc7543b0b0f
+Tuya,Tuya Matter device (certificate CSA2661LMAT57241),Other,CSA2661LMAT57241-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-9c85c69f275fae0c
+Tuya,Tuya Matter device (certificate CSA2661MMAT57242),Other,CSA2661MMAT57242-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-33c077d2635d0b22
+Tuya,Tuya Matter device (certificate CSA2661NMAT57243),Other,CSA2661NMAT57243-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-cb3ae021885564c0
+Tuya,Tuya Matter device (certificate CSA2661OMAT57244),Other,CSA2661OMAT57244-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-6008399c54c7f23d
+Tuya,Tuya Matter device (certificate CSA2661PMAT57245),Other,CSA2661PMAT57245-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-e495be199b68320b
+Tuya,Tuya Matter device (certificate CSA2661QMAT57246),Other,CSA2661QMAT57246-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-1f5853c45e0b7d1d
+Tuya,Tuya Matter device (certificate CSA2661RMAT57247),Other,CSA2661RMAT57247-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-8322a68a2d562384
+Tuya,Tuya Matter device (certificate CSA2661SMAT57248),Other,CSA2661SMAT57248-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-7da44422291e8693
+Tuya,Tuya Matter device (certificate CSA2661TMAT57249),Other,CSA2661TMAT57249-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-d7b768af6733a03c
+Tuya,Tuya Matter device (certificate CSA2661UMAT57250),Other,CSA2661UMAT57250-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-6dfd74d5c83ee2e8
+Tuya,Tuya Matter device (certificate CSA2661VMAT57251),Other,CSA2661VMAT57251-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-9ac9b0cbfcf43186
+Tuya,Tuya Matter device (certificate CSA2661WMAT57252),Other,CSA2661WMAT57252-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-8702c9e9ed47bcaf
+Tuya,Tuya Matter device (certificate CSA2661XMAT57253),Other,CSA2661XMAT57253-24,2026-12-04,Wi-Fi,no,https://mattercatalog.com/product/dcl-dad7c71abe85ef60
 Tuya,Tuya Outdoor Plug,Plugs,CSA24313MAT43462-24,2024-05-31,Wi-Fi,no,https://mattercatalog.com/product/dcl-e5142c37faf3ab33
 Tuya,Tuya Power Metering Switch Module,Sensors,CSA263ZUMAT54586-24,2026-07-21,Wi-Fi,no,https://mattercatalog.com/product/dcl-be61b352b62b7374
 Tuya,Tuya Power statistics socket,Plugs,CSA25944MAT47254-24,2025-09-29,,no,https://mattercatalog.com/product/power-statistics-socket
