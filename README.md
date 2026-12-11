@@ -27,6 +27,8 @@ The same certification data answers questions through a read-only MCP connector,
 
 These files are copies of the ones published at `https://mattercatalog.com/data/`. They are refreshed from the site after its data run.
 
+Each dated [release](https://github.com/DPWonder/matter-certified-products/releases) lists the models certified in the seven days before it, by brand and network, with their CSA certificate IDs. The same week on the site: <https://mattercatalog.com/new/this-week>.
+
 ## License
 
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse the data, also commercially, if you credit MatterCatalog and link to <https://mattercatalog.com/matter-statistics>.
