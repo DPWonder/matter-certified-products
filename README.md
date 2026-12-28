@@ -1,38 +1,75 @@
-# Matter certified products (open data)
+# Matter certified devices: the list as CSV and JSON
 
-Every Matter certified smart home product model that [MatterCatalog](https://mattercatalog.com) lists, as CSV and JSON. Facts only: no store links, no prices, no photos.
+Which smart home devices hold a Matter certificate, which network they use, and which have a checked US store link. **4,176 certified models from 516 brands**, one row each, free to download and reuse ([figures as of December 26, 2026](https://mattercatalog.com/matter-statistics)).
 
-| File | What it holds |
+**Only want to check one device?** [Search the certification ledger by name, model or certificate](https://mattercatalog.com/tools/is-it-matter-certified). It covers all 13,767 certified models on the ledger, more than the files here ([read on December 28, 2026](https://mattercatalog.com/open-data)).
+
+## Find a device without downloading anything
+
+| You want | Page |
 | --- | --- |
-| `matter-certified-products.csv` / `.json` | One row per certified product model: brand, model, category, CSA certificate ID, certification date, Matter network (Thread, Wi-Fi, Ethernet), whether MatterCatalog has a verified US store link, and the product's page. |
-| `matter-catalog.csv` / `.json` | Every catalog record, with its listing group, certification answer, certificate ID, certification date, network and listed platforms. |
+| Certified devices with a checked US store link (749) | [matter-certified-devices](https://mattercatalog.com/matter-devices/matter-certified-devices) |
+| What was certified in the last 7 days | [new/this-week](https://mattercatalog.com/new/this-week) |
+| Devices that use Thread, and what each needs | [matter-thread-devices](https://mattercatalog.com/matter-devices/matter-thread-devices) |
+| Whether you need a Thread border router | [do-i-need-a-thread-border-router](https://mattercatalog.com/tools/do-i-need-a-thread-border-router) |
+| Which brands support Matter | [which-brands-support-matter](https://mattercatalog.com/which-brands-support-matter) |
 
-The JSON files carry their own `dataAsOf` date, field notes and sources.
+## Matter certified devices by type
 
-## Where the data comes from
+Models on the certification ledger, [read on December 28, 2026](https://mattercatalog.com/matter-certified). Each number opens the newest models, the companies and the counts by month. A US list can also hold models without a certificate; each product page says whether it has one.
 
-Certificate IDs and certification dates are public records of the Connectivity Standards Alliance (the CSA's Distributed Compliance Ledger and its certified products list). MatterCatalog matches certificates to products, sorts them into categories and checks store links.
+| Type | Certified models | Use Thread | US list |
+| --- | --- | --- | --- |
+| Lights and bulbs | [5,883](https://mattercatalog.com/matter-certified/smart-lights) | 14% | [bulbs](https://mattercatalog.com/matter-devices/matter-light-bulbs) |
+| Plugs and outlets | [1,541](https://mattercatalog.com/matter-certified/smart-plugs) | 30% | [plugs](https://mattercatalog.com/matter-devices/matter-smart-plugs) |
+| Thermostats | [959](https://mattercatalog.com/matter-certified/thermostats) | 5% | [thermostats](https://mattercatalog.com/matter-devices/matter-thermostats) |
+| Blinds, shades and motors | [646](https://mattercatalog.com/matter-certified/blinds-and-shades) | 61% | [blinds](https://mattercatalog.com/matter-devices/matter-blinds-and-shades) |
+| Robot vacuums | [450](https://mattercatalog.com/matter-certified/robot-vacuums) | 0% | [robot vacuums](https://mattercatalog.com/matter-devices/matter-robot-vacuums) |
+| Sensors | [387](https://mattercatalog.com/matter-certified/sensors) | 78% | [motion sensors](https://mattercatalog.com/matter-devices/matter-motion-sensors) |
+| Hubs, bridges, border routers | [347](https://mattercatalog.com/matter-certified/hubs-and-bridges) | 4% | [hubs](https://mattercatalog.com/categories/hubs) |
+| Locks | [330](https://mattercatalog.com/matter-certified/smart-locks) | 90% | [locks](https://mattercatalog.com/matter-devices/matter-smart-locks) |
+| Switches and dimmers | [253](https://mattercatalog.com/matter-certified/light-switches) | 23% | [dimmers](https://mattercatalog.com/matter-devices/matter-dimmer-switches) |
 
-- Look up one product or certificate: <https://mattercatalog.com/matter-certified>
-- Newly certified products: <https://mattercatalog.com/new>
-- The same files on the site, with the method: <https://mattercatalog.com/open-data>
+## The files
 
-## Ask it from an AI assistant
+| File | One row for |
+| --- | --- |
+| `matter-certified-products.csv`, `.json` | each certified model |
+| `matter-catalog.csv`, `.json` | each catalog record, certified or not: filter on the `certification` column |
 
-The same certification data answers questions through a read-only MCP connector, no sign-in: `https://mattercatalog.com/api/mcp` (Streamable HTTP). Its first tool, `check_matter_certification`, takes a product name, model or CSA certificate ID and returns the matching ledger records. Set-up notes: <https://mattercatalog.com/developers>
+Each dated [release](https://github.com/DPWonder/matter-certified-products/releases) lists the models certified in the seven days before it.
 
-[![MatterCatalog MCP connector](https://glama.ai/mcp/connectors/com.mattercatalog/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.mattercatalog/catalog)
+The current copies are always at [mattercatalog.com/open-data](https://mattercatalog.com/open-data), with every column explained. The files here are copies of those.
 
-## Updates
+```csv
+brand,model,category,certificate_id,certified_date,network,us_store_link,product_url
+Aqara,Aqara Motion and Light Sensor P2,Sensors,CSA22084MAT40084-24,2022-11-03,Thread,yes,https://mattercatalog.com/product/aqara-motion-light-sensor-p2
+Meross,Meross MSS115 Smart Plug Mini (US/CA),Plugs,CSA22335MAT40335-24,2022-12-23,Wi-Fi,yes,https://mattercatalog.com/product/meross-smart-plug-mini
+```
 
-These files are copies of the ones published at `https://mattercatalog.com/data/`. They are refreshed from the site after its data run.
+Certified Thread locks with a US store link, in Python with nothing to install:
 
-Each dated [release](https://github.com/DPWonder/matter-certified-products/releases) lists the models certified in the seven days before it, by brand and network, with their CSA certificate IDs. The same week on the site: <https://mattercatalog.com/new/this-week>.
+```python
+import csv, io, urllib.request
+url = "https://mattercatalog.com/data/matter-certified-products.csv"
+rows = list(csv.DictReader(io.TextIOWrapper(urllib.request.urlopen(url), "utf-8")))
+for r in rows:
+    if r["category"] == "Locks" and r["network"] == "Thread" and r["us_store_link"] == "yes":
+        print(r["brand"], "|", r["model"], "|", r["certificate_id"])
+```
 
-## License
+Also there: a [JSON API and a read-only MCP server](https://mattercatalog.com/developers), no key and no sign-in, and an [RSS feed of new devices](https://mattercatalog.com/feed.xml).
 
-[Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse the data, also commercially, if you credit MatterCatalog and link to <https://mattercatalog.com/matter-statistics>.
+## What the data does and does not say
 
-## Found a mistake?
+- A model counts as certified only when a certificate from the Connectivity Standards Alliance (CSA) is matched to that exact model. A Matter claim without a certificate is labelled as unverified ([method](https://mattercatalog.com/open-data)).
+- The files are not the whole ledger. They hold the models MatterCatalog lists; the ledger has 13,767 ([open data page](https://mattercatalog.com/open-data)).
+- An empty `network` means it is not confirmed: 800 of the 4,176 models ([statistics](https://mattercatalog.com/matter-statistics)).
+- No prices, photos or store links are in the files, and devices are not tested by hand ([open data page](https://mattercatalog.com/open-data)).
+- MatterCatalog is independent and not affiliated with the CSA ([by type](https://mattercatalog.com/matter-certified)).
 
-Open an issue here, or write to team@mattercatalog.com. A wrong fact gets fixed at the source, so the site and these files both change.
+## Reuse
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), also for commercial use. Credit MatterCatalog and link to [mattercatalog.com/matter-statistics](https://mattercatalog.com/matter-statistics).
+
+Something wrong? Open an issue here or use the [contact page](https://mattercatalog.com/contact).
