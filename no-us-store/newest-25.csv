@@ -1,0 +1,26 @@
+brand,model,device_type,network,certificate_id,certified_date,product_url
+BENQ,BenQ Projector,Basic Video Player (TV),Wi-Fi,CSA266BPMAT57605-60,2026-12-24,https://mattercatalog.com/product/dcl-c9abc1f5f6fddee9
+Holiday Living,Holiday Living Matter device (certificate CSA266BSMAT57608),Not stated,Wi-Fi,CSA266BSMAT57608-24,2026-12-24,https://mattercatalog.com/product/dcl-432a679187ea0e0c
+Holiday Living,Holiday Living Matter device (certificate CSA266BTMAT57609),Not stated,Wi-Fi,CSA266BTMAT57609-24,2026-12-24,https://mattercatalog.com/product/dcl-57ccc791bcea74e4
+Lowe's,Lowe's Matter device (certificate CSA266BUMAT57610),Not stated,Wi-Fi,CSA266BUMAT57610-24,2026-12-24,https://mattercatalog.com/product/dcl-3a3554d29c288f84
+Lowe's,Lowe's Matter device (certificate CSA266BVMAT57611),Not stated,Wi-Fi,CSA266BVMAT57611-24,2026-12-24,https://mattercatalog.com/product/dcl-6eab6832800d967c
+NTT DOCOMO,NTT DOCOMO Matter device (certificate CSA266BOMAT57604),Not stated,Ethernet,CSA266BOMAT57604-60,2026-12-24,https://mattercatalog.com/product/dcl-43c2e175d68dcaac
+Cheil Electric,Cheil Electric Remote Smart Switch,On/Off Light,Wi-Fi,CSA266B5MAT57585-24,2026-12-23,https://mattercatalog.com/product/dcl-c249c2de7c207193
+You Lai Mi,You Lai Mi Smart Lighting (Controller-Gen 1),Extended Color Light,Wi-Fi,CSA266B6MAT57586-24,2026-12-23,https://mattercatalog.com/product/dcl-cb7136ef847fa84b
+Eaton Industries,Eaton Matter device (certificate CSA2667SMAT57464),Not stated,Wi-Fi,CSA2667SMAT57464-24,2026-12-21,https://mattercatalog.com/product/dcl-b0d4217bdbbbbf37
+Linkind,Linkind Smart Grow Light Bulb,Dimmable Light,Wi-Fi,CSA2667WMAT57468-24,2026-12-21,https://mattercatalog.com/product/dcl-0cab2c5bcff4f82d
+Longan.link,Longan.link SJBCD02-WG-YD.00,Aggregator (bridge),Ethernet,CSA2667VMAT57467-00,2026-12-21,https://mattercatalog.com/product/dcl-7e5ded7fc0f8a05f
+Longan.link,Longan.link SJBPCD-WG-DG1,Aggregator (bridge),Ethernet,CSA2667TMAT57465-00,2026-12-21,https://mattercatalog.com/product/dcl-8783ae1b9f6e5808
+Longan.link,Longan.link SJPCD-WG-DG-1,Aggregator (bridge),Ethernet,CSA2667UMAT57466-00,2026-12-21,https://mattercatalog.com/product/dcl-221c7b56be07efff
+Smartinn Control,Smartinn Control Matter device (certificate CSA2667RMAT57463),Aggregator (bridge),Ethernet,CSA2667RMAT57463-24,2026-12-19,https://mattercatalog.com/product/dcl-a1e2ba0211e4c5e7
+SUMI,SUMI Matter device (certificate CSA2667PMAT57461),Not stated,Ethernet,CSA2667PMAT57461-24,2026-12-16,https://mattercatalog.com/product/dcl-79e502a1b2e9dbc4
+LEDVANCE,LEDVANCE SMT MOW OUTDOOR PLUG EU 16A ACK (AD19889),On/Off Plug-in Unit,Wi-Fi,CSA2667OMAT57460-24,2026-12-15,https://mattercatalog.com/product/dcl-11e18f466803f3a9
+LEDVANCE,LEDVANCE SMT MOW PLUG EU 16A WH (AD19888),On/Off Plug-in Unit,Wi-Fi,CSA2667NMAT57459-24,2026-12-15,https://mattercatalog.com/product/dcl-84c5d5fb878b0b7f
+Morelinks,Morelinks Smart Thermostat,Aggregator (bridge),Thread,CSA2667FMAT57451-24,2026-12-15,https://mattercatalog.com/product/dcl-5f27e336434684c6
+Morelinks,Morelinks Smart Thermostat H1MLH01,Aggregator (bridge),Thread,CSA2667MMAT57458-24,2026-12-15,https://mattercatalog.com/product/dcl-9b507ba1b256b2b5
+Morelinks,Morelinks Smart Thermostat H1MLH02,Aggregator (bridge),Thread,CSA2667GMAT57452-24,2026-12-15,https://mattercatalog.com/product/dcl-9f69967673f7025c
+Morelinks,Morelinks Smart Thermostat H1MLH03,Aggregator (bridge),Thread,CSA2667HMAT57453-24,2026-12-15,https://mattercatalog.com/product/dcl-edeafbb4704c70b7
+Morelinks,Morelinks Smart Thermostat H1MLH10,Aggregator (bridge),Thread,CSA2667IMAT57454-24,2026-12-15,https://mattercatalog.com/product/dcl-0a9748f0206f1fc3
+Morelinks,Morelinks Smart Thermostat H1MLH11,Aggregator (bridge),Thread,CSA2667JMAT57455-24,2026-12-15,https://mattercatalog.com/product/dcl-7f84874e43acdcdb
+Morelinks,Morelinks Smart Thermostat H1MLH12,Aggregator (bridge),Thread,CSA2667KMAT57456-24,2026-12-15,https://mattercatalog.com/product/dcl-41cb8493d57ddd5f
+Morelinks,Morelinks Smart Thermostat H1MLH13,Aggregator (bridge),Thread,CSA2667LMAT57457-24,2026-12-15,https://mattercatalog.com/product/dcl-ce0bcd406ff02153

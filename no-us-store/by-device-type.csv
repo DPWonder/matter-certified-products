@@ -1,0 +1,45 @@
+device_type,certified_models,no_us_store_verified
+Extended Color Light,862,581
+Color Temperature Light,356,336
+On/Off Plug-in Unit,385,295
+Aggregator (bridge),236,192
+Window Covering,194,182
+Door Lock,221,174
+Dimmable Light,231,171
+Room Air Conditioner,163,159
+Robotic Vacuum Cleaner,205,158
+Air Purifier,97,86
+Thermostat,102,84
+On/Off Light,99,76
+Electrical Sensor,67,65
+Air Quality Sensor,43,38
+Occupancy Sensor,50,38
+Basic Video Player (TV),33,33
+Mounted On/Off Control,31,31
+Camera,32,29
+Fan,55,29
+Generic Switch,30,24
+Contact Sensor,29,23
+Temperature Sensor,28,23
+Smoke CO Alarm,24,20
+Dimmable Plug-in Unit,23,15
+Humidity Sensor,14,13
+On/Off Light Switch,19,13
+Water Leak Detector,7,4
+Light Sensor,4,3
+Window Covering Controller,3,3
+Bridged Node,2,2
+Laundry Washer,2,2
+Pump,2,2
+Chime,1,1
+Dishwasher,1,1
+Mounted Dimmable Load Control,1,1
+Network Infrastructure Manager,1,1
+Power Source,1,1
+Refrigerator,1,1
+Soil Sensor,1,1
+Water Valve,1,1
+Dimmer Switch,1,0
+Thread Border Router,1,0
+Not stated,517,492
+Total,4176,3404
