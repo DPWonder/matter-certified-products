@@ -28,7 +28,7 @@ Models on the certification ledger, [read on December 28, 2026](https://matterca
 | Sensors | [387](https://mattercatalog.com/matter-certified/sensors) | 78% | [motion sensors](https://mattercatalog.com/matter-devices/matter-motion-sensors) |
 | Hubs, bridges, border routers | [347](https://mattercatalog.com/matter-certified/hubs-and-bridges) | 4% | [hubs](https://mattercatalog.com/categories/hubs) |
 | Locks | [330](https://mattercatalog.com/matter-certified/smart-locks) | 90% | [locks](https://mattercatalog.com/matter-devices/matter-smart-locks) |
-| Switches and dimmers | [253](https://mattercatalog.com/matter-certified/light-switches) | 23% | [dimmers](https://mattercatalog.com/matter-devices/matter-dimmer-switches) |
+| Switches and dimmers | [253](https://mattercatalog.com/matter-certified/light-switches) | 23% | [light switches](https://mattercatalog.com/matter-devices/matter-light-switches), [dimmers](https://mattercatalog.com/matter-devices/matter-dimmer-switches) |
 
 ## The files
 
